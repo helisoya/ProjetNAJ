@@ -3,4 +3,4 @@ setInteractionScript(Water;LookWater)
 setInteractionScript(Ship;LookShip)
 setInteractionScript(Path;ToWaterfall)
 
-interaction()
+interaction(false)

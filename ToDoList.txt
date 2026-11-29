@@ -13,6 +13,7 @@ ANF
 - Vérifier fuites de mémoires                                                         UI Seulement, tout revérifier
 - Mettre à jour le Character Generator
 - Revoir Callbacks / Invoke (FlowState) -> INT
+- Vérifier camera pan (intéraction), surtout quand un lerp est en cours
 
 
 Musiques :

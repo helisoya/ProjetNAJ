@@ -1,4 +1,4 @@
-#062B09DA34996AA6B871D17FC970D6BB-2D9306BD4812D6D3E0A23AF161868C94
+#062B09DA34996AA6B871D17FC970D6BB-0E8FD9051314F895481F835F46AC9054
 42nullnullTalk_Chasseur_Confirm_Lie_1
 340Choice_Yes2nullnullnullChoice_RevealHisSecret13FilsWeirdQuest==4nullnullChoice_NotNow23nullnullnull
 42Char_LoupGarounullTalk_Chasseur_Ours_1
@@ -7,22 +7,22 @@
 42Char_LoupGarounullTalk_Chasseur_Ours_4
 42Char_LoupGarounullTalk_Chasseur_Ours_5
 42Char_LoupGarounullTalk_Chasseur_Ours_6
-75ChasseurNormal
+78ChasseurNormal
 42Char_ChasseurnullTalk_Chasseur_Ours_7
-114LieToChasseurQuest=2
-114ValueFils+3
+117LieToChasseurQuest=2
+117ValueFils+3
 4929
 42Char_LoupGarounullTalk_Chasseur_Fils_1
 42Char_ChasseurnullTalk_Chasseur_Fils_2
 42Char_LoupGarounullTalk_Chasseur_Fils_3
 42Char_LoupGarounullTalk_Chasseur_Fils_4
-75ChasseurNormal
+78ChasseurNormal
 42Char_ChasseurnullTalk_Chasseur_Fils_5
-114LieToChasseurQuest=3
-114ValueFils-3
-114ValueChasseur+2
+117LieToChasseurQuest=3
+117ValueFils-3
+117ValueChasseur+2
 4929
-110CycleCount28124226
+113CycleCount28124226
 51ChasseurC1Default
 4928
 51ChasseurC2Default

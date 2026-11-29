@@ -85,4 +85,4 @@ dialog(null;null;Prototype_A_26)
 setInteractionHidden(Exit;true)
 setInteractionScript(Forward;A2)
 
-interaction()
+interaction(false)

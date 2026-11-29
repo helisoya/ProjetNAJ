@@ -1,6 +1,6 @@
-#86740BA522FF21E70A8CD93EC27AA891-2D9306BD4812D6D3E0A23AF161868C94
+#86740BA522FF21E70A8CD93EC27AA891-0E8FD9051314F895481F835F46AC9054
 47150LookCounter > 0
-114LookCounter-1
+117LookCounter-1
 47312ConfrontedChasseurSecret == 2
 42nullnullWatch_Boris_Keys_1
 42nullnullWatch_Boris_Keys_2
@@ -12,23 +12,23 @@
 4911
 4913
 4913
-98BorisScene00.5true
-74Boris10.5false
-110BorisCounter46016119222325428531
+101BorisScene00.5true
+77Boris10.5false
+113BorisCounter46016119222325428531
 42nullnullWatch_Boris_1
-114BorisCounter+1
+117BorisCounter+1
 4946
 42nullnullWatch_Boris_2
-114BorisCounter+1
+117BorisCounter+1
 4946
 42nullnullWatch_Boris_3
-114BorisCounter+1
+117BorisCounter+1
 4946
 42nullnullWatch_Boris_4
-114BorisCounter+1
+117BorisCounter+1
 4946
 42nullnullWatch_Boris_5
-114BorisCounter+1
+117BorisCounter+1
 4946
 473234ConfrontedChasseurSecret == 2
 66
@@ -45,8 +45,8 @@
 42Char_BorisnullTalk_Boris_Presentation_7
 4945
 4946
-74Boris00.5true
-98BorisScene10.5false
+77Boris00.5true
+101BorisScene10.5false
 51/VMP/Common/PrintLookCounter
 4952
 42nullnullCounter_Look_0

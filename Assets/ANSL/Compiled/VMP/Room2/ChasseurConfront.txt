@@ -1,4 +1,4 @@
-#2A8029E071DF81FD49177333E0419CA7-2D9306BD4812D6D3E0A23AF161868C94
+#2A8029E071DF81FD49177333E0419CA7-0E8FD9051314F895481F835F46AC9054
 42Char_LoupGarounullTalk_Chasseur_Secret_1
 42Char_ChasseurnullTalk_Chasseur_Secret_2
 42Char_LoupGarounullTalk_Chasseur_Secret_3
@@ -37,7 +37,7 @@
 42Char_LoupGarounullTalk_Chasseur_Secret_32
 42Char_LoupGarounullTalk_Chasseur_Secret_33
 42Char_ChasseurnullTalk_Chasseur_Secret_34
-75ChasseurNormal
+78ChasseurNormal
 42Char_ChasseurnullTalk_Chasseur_Secret_35
 42Char_ChasseurnullTalk_Chasseur_Secret_36
 42Char_ChasseurnullTalk_Chasseur_Secret_37
@@ -55,24 +55,24 @@
 42Char_LoupGarounullTalk_Chasseur_Secret_49
 42Char_ChasseurnullTalk_Chasseur_Secret_50
 42Char_LoupGarounullTalk_Chasseur_Secret_51
-114ValueChasseur+3
-114ConfrontedChasseurSecret=2
+117ValueChasseur+3
+117ConfrontedChasseurSecret=2
 4964
 42Char_ChasseurnullTalk_Chasseur_Secret_Fail2_1
 42Char_LoupGarounullTalk_Chasseur_Secret_Fail2_2
-114ValueChasseur-1
-114ConfrontedChasseurSecret=1
+117ValueChasseur-1
+117ConfrontedChasseurSecret=1
 4964
 4969
 42Char_ChasseurnullTalk_Chasseur_Secret_Fail1_1
-114ValueChasseur-1
-114ConfrontedChasseurSecret=1
+117ValueChasseur-1
+117ConfrontedChasseurSecret=1
 4969
 4974
 42Char_ChasseurnullTalk_Chasseur_Secret_Fail1_1
-114ValueChasseur-1
-114ConfrontedChasseurSecret=1
+117ValueChasseur-1
+117ConfrontedChasseurSecret=1
 4974
 4977
-114ConfrontedChasseurSecret=1
+117ConfrontedChasseurSecret=1
 4977

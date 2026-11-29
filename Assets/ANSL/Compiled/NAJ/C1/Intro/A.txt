@@ -1,13 +1,13 @@
-#4DF3A2A6FC486844B16C7E66FF75C4B7-2D9306BD4812D6D3E0A23AF161868C94
+#4DF3A2A6FC486844B16C7E66FF75C4B7-0E8FD9051314F895481F835F46AC9054
 58Loadingfalse
 69C1/Boatfalse
-109Loading
-97Day
-99WaterStormtrue
-98Fog0.25
-90true
-890.004
-88#B1D7FB
+112Loading
+100Day
+102WaterStormtrue
+101Fog0.25
+93true
+920.004
+91#B1D7FB
 711
 460false
 31
@@ -18,12 +18,12 @@
 42nullnullC1_Intro_A_5
 42nullnullC1_Intro_A_6
 42nullnullC1_Intro_A_7
-106false
-1162
+109false
+1192
 55SeaCalm
 56KaliaPortStings
 440false
-1161
+1191
 42nullnullC1_Intro_A_8
 42nullnullC1_Intro_A_9
 42nullnullC1_Intro_A_10
@@ -33,7 +33,7 @@
 42Char_UnknownnullC1_Intro_A_14
 42nullnullC1_Intro_A_15
 29SartttrueFront
-74Sartt11false
+77Sartt11false
 42Char_RannnullC1_Intro_A_16
 42Char_UnknownSarttC1_Intro_A_17
 1C1_Sartt
@@ -50,53 +50,53 @@
 42Char_SarttSarttC1_Intro_A_28
 42Char_RannnullC1_Intro_A_29
 42Char_RannnullC1_Intro_A_30
-75SarttForward0.1
-77SarttNormal
+78SarttForward0.1
+80SarttNormal
 42Char_SarttSarttC1_Intro_A_31
 42Char_SarttSarttC1_Intro_A_32
 42Char_SarttSarttC1_Intro_A_33
 42Char_SarttSarttC1_Intro_A_34
 42Char_RannnullC1_Intro_A_35
-75SarttNormal0.1
-77SarttNormal
+78SarttNormal0.1
+80SarttNormal
 42Char_SarttSarttC1_Intro_A_36
 42Char_RannnullC1_Intro_A_37
 42Char_SailornullC1_Intro_A_38
-75SarttHandRaised0.1
-77SarttNormal
+78SarttHandRaised0.1
+80SarttNormal
 42Char_SarttSarttC1_Intro_A_39
 42Char_SarttSarttC1_Intro_A_40
-106false
+109false
 441true
-72-39.41-20.6
-730-108.30
-83SarttSpeechSpot
-82SarttSpeechSpot
-1162
+75-39.41-20.6
+760-108.30
+86SarttSpeechSpot
+85SarttSpeechSpot
+1192
 440false
 42Char_SarttSarttC1_Intro_A_41
 42Char_SarttSarttC1_Intro_A_42
 42Char_SarttSarttC1_Intro_A_43
 42Char_SarttSarttC1_Intro_A_44
-106false
+109false
 441true
 57ShipHorn
 56null
 65Sailors
 65Kalia
 64Sartt
-1162
+1192
 42nullnullC1_Intro_A_45
 42nullnullC1_Intro_A_46
 42nullnullC1_Intro_A_47
-72-80.21-37.6
-730-1330
+75-80.21-37.6
+760-1330
 440false
 42nullnullC1_Intro_A_48
 29GeraldCoatfalsePensiveSpot
 42Char_UnknownnullC1_Intro_A_49
 42Char_RannnullC1_Intro_A_50
-730-222.801.0true
+760-222.801.0true
 42nullnullC1_Intro_A_51
 42Char_RannnullC1_Intro_A_52
 42Char_RannnullC1_Intro_A_53
@@ -105,7 +105,7 @@
 42Char_UnknownGeraldCoatC1_Intro_A_56
 42Char_UnknownGeraldCoatC1_Intro_A_57
 42Char_UnknownGeraldCoatC1_Intro_A_58
-75GeraldCoatBrushHair
+78GeraldCoatBrushHair
 42Char_GeraldGeraldCoatC1_Intro_A_59
 42Char_GeraldGeraldCoatC1_Intro_A_60
 42Char_RannnullC1_Intro_A_61
@@ -127,11 +127,11 @@
 42nullnullC1_Intro_A_77
 42Char_RannnullC1_Intro_A_78
 42Char_RannnullC1_Intro_A_79
-77GeraldCoatSurprise
-81GeraldCoatSerious
+80GeraldCoatSurprise
+84GeraldCoatSerious
 42Char_GeraldGeraldCoatC1_Intro_A_80
-77GeraldCoatNormal
-81GeraldCoatSerious
+80GeraldCoatNormal
+84GeraldCoatSerious
 42Char_GeraldGeraldCoatC1_Intro_A_81
 42Char_RannnullC1_Intro_A_82
 42Char_RannnullC1_Intro_A_83
@@ -143,14 +143,14 @@
 42Char_RannnullC1_Intro_A_89
 42Char_RannnullC1_Intro_A_90
 42Char_RannnullC1_Intro_A_91
-77GeraldCoatWink
-81GeraldCoatNormal
+80GeraldCoatWink
+84GeraldCoatNormal
 42Char_GeraldGeraldCoatC1_Intro_A_92
 42Char_GeraldGeraldCoatC1_Intro_A_93
 42Char_GeraldGeraldCoatC1_Intro_A_94
 42Char_RannnullC1_Intro_A_95
-77GeraldCoatNormal
-81GeraldCoatNormal
+80GeraldCoatNormal
+84GeraldCoatNormal
 42Char_GeraldGeraldCoatC1_Intro_A_96
 42Char_GeraldGeraldCoatC1_Intro_A_97
 42Char_RannnullC1_Intro_A_98
@@ -166,8 +166,8 @@
 42Char_GeraldGeraldCoatC1_Intro_A_108
 42Char_RannnullC1_Intro_A_109
 42Char_RannnullC1_Intro_A_110
-77GeraldCoatNormal
-81GeraldCoatSerious
+80GeraldCoatNormal
+84GeraldCoatSerious
 42Char_GeraldGeraldCoatC1_Intro_A_111
 42Char_GeraldGeraldCoatC1_Intro_A_112
 42Char_GeraldGeraldCoatC1_Intro_A_113
@@ -184,27 +184,27 @@
 42Char_GeraldGeraldCoatC1_Intro_A_124
 42Char_RannnullC1_Intro_A_125
 42Char_RannnullC1_Intro_A_126
-77GeraldCoatSurprise
-81GeraldCoatSerious
-75GeraldCoatSurprise0.1
+80GeraldCoatSurprise
+84GeraldCoatSerious
+78GeraldCoatSurprise0.1
 42Char_GeraldGeraldCoatC1_Intro_A_127
 42Char_GeraldGeraldCoatC1_Intro_A_128
 42Char_RannnullC1_Intro_A_129
-77GeraldCoatNormal
-81GeraldCoatNormal
-75GeraldCoatNormal0.1
+80GeraldCoatNormal
+84GeraldCoatNormal
+78GeraldCoatNormal0.1
 42Char_GeraldGeraldCoatC1_Intro_A_130
 42Char_RannnullC1_Intro_A_131
 42Char_RannnullC1_Intro_A_132
 42Char_RannnullC1_Intro_A_133
-75GeraldCoatThinking0.1
-77GeraldCoatNormal
-81GeraldCoatSerious
+78GeraldCoatThinking0.1
+80GeraldCoatNormal
+84GeraldCoatSerious
 42Char_GeraldGeraldCoatC1_Intro_A_134
 42Char_GeraldGeraldCoatC1_Intro_A_135
 42Char_GeraldGeraldCoatC1_Intro_A_136
 42Char_RannnullC1_Intro_A_137
-106false
+109false
 441true
 1C1_Gerald
 42nullnullC1_Intro_A_138

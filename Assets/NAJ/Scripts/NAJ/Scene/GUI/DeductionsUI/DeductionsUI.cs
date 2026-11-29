@@ -821,10 +821,14 @@ namespace NAJ.GUI
         {
             audioManager = null;
             PersistentDataManager.instance.GetANFInput().GetInput().actions.FindAction("Deductions").performed -= OnDeductionsInput;
-            foreach (DeductionsUINode uINode in nodes)
+            if (nodes != null)
             {
-                uINode.Cleanup();
+                foreach (DeductionsUINode uINode in nodes)
+                {
+                    uINode.Cleanup();
+                }
             }
+
             return true;
         }
     }

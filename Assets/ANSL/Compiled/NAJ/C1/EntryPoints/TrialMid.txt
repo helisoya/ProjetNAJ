@@ -1,8 +1,8 @@
-#63235458BFC9244AFAC4F181E710B151-2D9306BD4812D6D3E0A23AF161868C94
-871
+#63235458BFC9244AFAC4F181E710B151-0E8FD9051314F895481F835F46AC9054
+901
 51GeneralSetup
-95c1_commonc1_trial_B
-96Location_C1_TrialPart2
+98c1_commonc1_trial_B
+99Location_C1_TrialPart2
 0C1_Herbarium
 0C1_Injury
 0C1_Coat
@@ -18,12 +18,12 @@
 1C1_Juno
 58Loadingfalse
 69Common/Courtroomfalse
-109Loading
+112Loading
 29JudgefalseJudgeSpot
 29RobertfalseProsecutorSpot
 29RannCoatfalseDefenseSpot
 29JunotrueLobbySpot
-75JudgeTurtleInShell
-72AllCam
-73AllCam
+78JudgeTurtleInShell
+75AllCam
+76AllCam
 51../Trial/B/Start

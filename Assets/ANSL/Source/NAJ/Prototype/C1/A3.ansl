@@ -10,4 +10,4 @@ setInteractionHidden(Exit;true)
 setInteractionHidden(Sartt;true)
 setInteractionScript(Sherif;A4)
 
-interaction()
+interaction(false)

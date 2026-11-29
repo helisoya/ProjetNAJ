@@ -10,4 +10,4 @@ fadeFg(0;false)
 setInteractionHidden(Exit;true)
 setInteractionScript(Sartt;A3)
 
-interaction()
+interaction(false)

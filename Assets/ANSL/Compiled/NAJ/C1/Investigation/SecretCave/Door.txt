@@ -1,8 +1,8 @@
-#1AFA8FC74D12D66A2F68B6121E0956B1-2D9306BD4812D6D3E0A23AF161868C94
+#1AFA8FC74D12D66A2F68B6121E0956B1-0E8FD9051314F895481F835F46AC9054
 461true
 680.4
-721.6-231
-99Lighttrue
+751.6-231
+102Lighttrue
 460false
 47610C1_SecretElk == 2
 42Char_RannnullC1_SecretCave_After_1
@@ -14,7 +14,7 @@
 42Char_RannnullC1_SecretCave_NoAxe_2
 42Char_RannnullC1_SecretCave_NoAxe_3
 42Char_RannnullC1_SecretCave_NoAxe_4
-114C1_SecretElk=1
+117C1_SecretElk=1
 4951
 471820C1_SecretElk == 1
 42Char_RannnullC1_SecretCave_Axe_1
@@ -28,18 +28,18 @@
 42nullnullC1_SecretCave_Axe_4
 42nullnullC1_SecretCave_Axe_5
 65Door
-99DoorPiecefalse
+102DoorPiecefalse
 440false
 670.10.2
 42Char_RannnullC1_SecretCave_Axe_6
-106false
-75ElkLookBehind
-1163
+109false
+78ElkLookBehind
+1193
 711
 55SpookyCaveEmpty
 57Elk
 64Elk
-1162
+1192
 440false
 42Char_RannnullC1_SecretCave_Axe_7
 42Char_RannnullC1_SecretCave_Axe_8
@@ -47,14 +47,14 @@
 42nullnullC1_SecretCave_Axe_10
 42Char_RannnullC1_SecretCave_Axe_11
 42Char_RannnullC1_SecretCave_Axe_12
-114C1_SecretElk=2
-112ACHIEVEMENT_C1_SECRETELK
+117C1_SecretElk=2
+115ACHIEVEMENT_C1_SECRETELK
 4951
 4952
-106false
+109false
 461true
 680.5
-72default
-99Lightfalse
+75default
+102Lightfalse
 460false
 51Interaction

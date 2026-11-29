@@ -3,4 +3,4 @@ setInteractionScript(Flag;Flag)
 setInteractionScript(Left;ToDeadEnd)
 setInteractionScript(Right;ToRiverPath)
 
-interaction()
+interaction(false)

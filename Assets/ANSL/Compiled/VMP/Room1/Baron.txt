@@ -1,12 +1,12 @@
-#DA7FE127FEF068CF76CABB50144DAE19-2D9306BD4812D6D3E0A23AF161868C94
+#DA7FE127FEF068CF76CABB50144DAE19-0E8FD9051314F895481F835F46AC9054
 4713TalkedBaron == 1 && CycleCount == 0
 42nullnullTalk_Character_Done_1
 4965
-74Baron00.5true
-82BaronFront
-83BaronFront
-74Baron10.5false
-110CycleCount8052
+77Baron00.5true
+85BaronFront
+86BaronFront
+77Baron10.5false
+113CycleCount8052
 42nullnullChoice_InteractCharacter
 340Choice_Talk10nullnullnullChoice_Search40nullnullnullChoice_Nothing50nullnullnull
 471113TalkedBaron == 1
@@ -36,12 +36,12 @@
 51BaronDrinkQuestC1No
 4937
 4937
-114TalkedBaron=1
+117TalkedBaron=1
 4939
 4951
 474147SearchCounter > 0
-114SearchCounter-1
-114SecretBaron=1
+117SearchCounter-1
+117SecretBaron=1
 42nullnullSteal_Baron_1
 42nullnullSteal_Baron_2
 51/VMP/Common/PrintSearchCounter
@@ -55,14 +55,14 @@
 42Char_BaronnullTalk_Baron_Presentation_2
 42nullnullTalk_Baron_Presentation_3
 42Char_LoupGarounullTalk_Baron_Presentation_4
-114DrinkQuest=1
-114TalkedBaron=1
+117DrinkQuest=1
+117TalkedBaron=1
 4959
-74Baron00.5true
-82BaronBaronSpot
-83BaronBaronSpot
-75BaronNormal
-74Baron10.5false
+77Baron00.5true
+85BaronBaronSpot
+86BaronBaronSpot
+78BaronNormal
+77Baron10.5false
 4965
 51/VMP/Common/CycleCheck
 51Interaction

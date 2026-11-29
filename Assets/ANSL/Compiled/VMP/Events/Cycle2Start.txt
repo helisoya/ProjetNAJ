@@ -1,36 +1,36 @@
-#8636B78A7AADE33ADA787EE0CEB41AD1-2D9306BD4812D6D3E0A23AF161868C94
+#8636B78A7AADE33ADA787EE0CEB41AD1-0E8FD9051314F895481F835F46AC9054
 461true
 62
 69Room1
 29BarontrueFront
 29RivalfalseFront
 29BoristrueFront
-75RivalAngry
-75BaronAngry
+78RivalAngry
+78BaronAngry
 460false
 42Char_RivalnullScene_NoTime_1
 42Char_RivalnullScene_NoTime_2
 42Char_RivalnullScene_NoTime_3
-74Rival00.5true
+77Rival00.5true
 64Rival
-74Baron10.5false
+77Baron10.5false
 42Char_BaronnullScene_NoTime_4
 42Char_BaronnullScene_NoTime_5
 42Char_BaronnullScene_NoTime_6
-74Baron00.5true
-82BaronBaronSpot
-83BaronBaronSpot
-75BaronNormal
-74Baron10.5false
-114CycleCount=2
-114LookCounter=1
-114SearchCounter=2
-114TalkedBaron=0
-114TalkedChasseur=0
-114TalkedFils=0
-114TalkedHumain=0
-114TalkedRival=0
-96Location_VMP_Cycle2
+77Baron00.5true
+85BaronBaronSpot
+86BaronBaronSpot
+78BaronNormal
+77Baron10.5false
+117CycleCount=2
+117LookCounter=1
+117SearchCounter=2
+117TalkedBaron=0
+117TalkedChasseur=0
+117TalkedFils=0
+117TalkedHumain=0
+117TalkedRival=0
+99Location_VMP_Cycle2
 31
 51../Common/PrintLookCounter
 51../Common/PrintSearchCounter

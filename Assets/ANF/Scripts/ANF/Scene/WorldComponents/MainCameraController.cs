@@ -272,12 +272,38 @@ namespace ANF.Scene
         }
 
         /// <summary>
+		/// Sets the manual rotation focal point
+		/// </summary>
+		/// <param name="focalPoint">The focal point</param>
+		/// <param name="resetPosition">True if the current lerp value should be reset</param>
+        public void SetManualRotationFocalPoint(Vector3 focalPoint, bool resetPosition)
+        {
+            manualRotationFocalPoint = focalPoint;
+
+            if (resetPosition && (allowedManualRotation.x != 0 || allowedManualRotation.y != 0))
+                currentManualRotationLerp = Mathf.Abs(allowedManualRotation.x) / (allowedManualRotation.y - allowedManualRotation.x);
+            else
+                currentManualRotationLerp = 0.5f;
+        }
+
+        /// <summary>
+		/// Sets the manual rotation focal point to the current camera position
+		/// </summary>
+		/// <param name="resetPosition">True if the current lerp value should be reset</param>
+        public void SetManualRotationFocalPointToCurrentRotation(bool resetPosition)
+        {
+            if (Rotating)
+                SetManualRotationFocalPoint(lerpRotation.target, resetPosition);
+            else
+                SetManualRotationFocalPoint(currentRotation, resetPosition);
+        }
+
+        /// <summary>
         /// Changes if the camera can be manually rotated
         /// </summary>
         /// <param name="canRotate">True if the camera can be manually rotated</param>
         /// <param name="skipCurrentLerps">True to end current rotation & movement lerps</param>
-        /// <param name="setFocalPoint">True if the focal point should be updated</param>
-        public void SetCanManualRotate(bool canRotate, bool skipCurrentLerps = true, bool setFocalPoint = true)
+        public void SetCanManualRotate(bool canRotate, bool skipCurrentLerps = true)
         {
             if (canManualRotate == canRotate)
                 return;
@@ -294,17 +320,6 @@ namespace ANF.Scene
 
                 if (skipCurrentLerps && Moving)
                     SetPosition(lerpPosition.target);
-
-                if (setFocalPoint)
-                {
-                    if (Rotating)
-                        manualRotationFocalPoint = lerpRotation.target;
-                    else
-                        manualRotationFocalPoint = currentRotation;
-
-                    currentManualRotationLerp = Mathf.Abs(allowedManualRotation.x) / (allowedManualRotation.y - allowedManualRotation.x);
-                }
-
             }
             else
             {
@@ -334,9 +349,25 @@ namespace ANF.Scene
 
             allowedManualRotation = new Vector2(minDelta, maxDelta);
 
-            baseLerp = Mathf.Clamp(baseLerp, minDelta, maxDelta);
+            SetRotationLerpValue(baseLerp);
+        }
 
-            currentManualRotationLerp = (baseLerp - allowedManualRotation.x) / (allowedManualRotation.y - allowedManualRotation.x);
+        /// <summary>
+		/// Change the disired rotation angle value
+		/// </summary>
+		/// <param name="desiredAngle">The new desired angle</param>
+        public void SetRotationLerpValue(float desiredAngle)
+        {
+            if (allowedManualRotation.x == 0 && allowedManualRotation.y == 0)
+            {
+                currentManualRotationLerp = 0.5f;
+            }
+            else
+            {
+                desiredAngle = Mathf.Clamp(desiredAngle, allowedManualRotation.x, allowedManualRotation.y);
+                currentManualRotationLerp = (desiredAngle - allowedManualRotation.x) / (allowedManualRotation.y - allowedManualRotation.x);
+            }
+
             if (IsManualyRotatingViaLerp)
                 lerpManualRotate.StopLerp();
         }

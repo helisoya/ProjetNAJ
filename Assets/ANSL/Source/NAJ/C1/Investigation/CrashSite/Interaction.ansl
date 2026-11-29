@@ -4,4 +4,4 @@ setInteractionHidden(Exit;true)
 setInteractionScript(SarttHead;Head)
 setInteractionScript(SarttKnife;Knife)
 
-interaction()
+interaction(false)

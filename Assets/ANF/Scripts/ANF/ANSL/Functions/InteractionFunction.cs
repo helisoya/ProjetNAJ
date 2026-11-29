@@ -13,55 +13,39 @@ namespace ANF.ANSL
 
         functionBody: "interaction",
         functionAutoComplete: new string[] {
-            "interaction()",
-            "interaction(AngleMin;AngleMax)",
-            "interaction(AngleMin;AngleMax;UpdateFocalPoint)",
-            "interaction(AngleMin;AngleMax;UpdateFocalPoint;SkipCameraRotation)"
+            "interaction(AllowManualRotation)"
         },
         functionDesc: "Starts the interaction mode")]
     public class InteractionFunction : ANSLFunction
     {
         private InteractionMode interactionMode;
         private bool waitingForInteraction;
+        private bool allowManualRotation;
 
         public override FunctionParameterType[][] GetParametersTemplates()
         {
             return new FunctionParameterType[][] {
-                new FunctionParameterType[]{},
-                new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT},
-                new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
-                new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.BOOL},
             };
         }
 
         protected override void OnStartProcess()
         {
-            if (manager.GetGUIManager().GetComponent<DialogUI>(out DialogUI dialogUI))
-                dialogUI.SetEnabled(false);
-
-            if (parameters.GetTemplateId() != 0 &&
-                parameters.GetParameter(0, out float angleMin) &&
-                parameters.GetParameter(1, out float angleMax) &&
-                manager.GetWorld().GetComponent(out MainCameraController cameraController))
-            {
-                bool skipLerps = true;
-                if (!parameters.GetParameter(3, out skipLerps))
-                    skipLerps = true;
-
-                bool updateFocalPoint = true;
-                if (!parameters.GetParameter(2, out updateFocalPoint))
-                    updateFocalPoint = true;
-
-                cameraController.SetAllowedCameraRotation(angleMin, angleMax);
-                cameraController.SetCanManualRotate(true, skipLerps, updateFocalPoint);
-
-                if (manager.GetGUIManager().GetComponent(out CameraManualPanUI panUI))
-                    panUI.SetEnabled(true);
-            }
-
             if (manager.GetWorld().GetComponent<InteractionMode>(out interactionMode))
             {
-                interactionMode.StartInteractionMode(parameters.GetTemplateId() != 0);
+                if (manager.GetGUIManager().GetComponent<DialogUI>(out DialogUI dialogUI))
+                    dialogUI.SetEnabled(false);
+
+                if (parameters.GetParameter(0, out allowManualRotation) &&
+                    manager.GetWorld().GetComponent(out MainCameraController cameraController))
+                {
+                    cameraController.SetCanManualRotate(allowManualRotation);
+
+                    if (manager.GetGUIManager().GetComponent(out CameraManualPanUI panUI))
+                        panUI.SetEnabled(allowManualRotation);
+                }
+
+                interactionMode.StartInteractionMode(allowManualRotation);
 
                 waitingForInteraction = true;
             }
@@ -82,7 +66,7 @@ namespace ANF.ANSL
 
                 EndProcess();
 
-                if (parameters.GetTemplateId() != 0)
+                if (allowManualRotation)
                 {
                     if (manager.GetWorld().GetComponent(out MainCameraController cameraController))
                         cameraController.SetCanManualRotate(false);
@@ -108,13 +92,19 @@ namespace ANF.ANSL
         protected override void OnSave(JSON json)
         {
             if (waitingForInteraction)
+            {
+                json.Add("allowManualRotation", allowManualRotation);
                 json.Add("waitingForInteraction", waitingForInteraction);
+            }
+
         }
 
         protected override void OnLoad(JSON json)
         {
             if (json.ContainsKey("waitingForInteraction"))
                 waitingForInteraction = json.GetBool("waitingForInteraction");
+            if (json.ContainsKey("allowManualRotation"))
+                allowManualRotation = json.GetBool("allowManualRotation");
         }
     }
 }

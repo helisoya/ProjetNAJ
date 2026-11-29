@@ -1,7 +1,7 @@
-#94292481FFEBD484C1DE769FDDE02376-2D9306BD4812D6D3E0A23AF161868C94
-74Chasseur00.5true
-74Rival00.5true
-74Fils10.5false
+#94292481FFEBD484C1DE769FDDE02376-0E8FD9051314F895481F835F46AC9054
+77Chasseur00.5true
+77Rival00.5true
+77Fils10.5false
 42Char_FilsnullScene_End_FilsChasseur3_1
 42Char_FilsnullScene_End_FilsChasseur3_2
 42Char_FilsnullScene_End_FilsChasseur3_3
@@ -14,22 +14,22 @@
 42Char_FilsnullScene_End_HelpFils2_4
 42Char_FilsnullScene_End_HelpFils2_5
 42Char_FilsnullScene_End_HelpFils2_6
-114ValueChasseur-3
+117ValueChasseur-3
 51/VMP/Endings/ChasseurDead
 66
 4920
 4920
 4922
 4922
-74Fils00.5true
-74Chasseur10.5false
+77Fils00.5true
+77Chasseur10.5false
 42Char_ChasseurnullScene_End_HunterHuman1_1
 42Char_ChasseurnullScene_End_HunterHuman1_2
 42Char_ChasseurnullScene_End_HunterHuman1_3
 42Char_ChasseurnullScene_End_HunterHuman1_4
 472938ValueFils <= 0
-74Chasseur00.5true
-74Fils10.5false
+77Chasseur00.5true
+77Fils10.5false
 42Char_FilsnullScene_End_HunterHuman_Ennemy_1
 42Char_FilsnullScene_End_HunterHuman_Ennemy_2
 42Char_FilsnullScene_End_Lose_1

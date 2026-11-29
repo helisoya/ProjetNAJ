@@ -14,4 +14,4 @@ setInteractionScript(TestStatic;Statics_1)
 setInteractionScript(TestStatic2;Statics_2)
 setInteractionScript(Exit;Statics_Exit)
 
-interaction()
+interaction(false)

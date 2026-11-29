@@ -1,4 +1,4 @@
-#A5293C43DB9C45EBBD41993EBFE5051F-2D9306BD4812D6D3E0A23AF161868C94
+#A5293C43DB9C45EBBD41993EBFE5051F-0E8FD9051314F895481F835F46AC9054
 234
 35
 1218913False232False363False4109False5140False
@@ -6,28 +6,28 @@
 27true
 42Char_JunoJunoC1_Trial_Testimony2_Testimony_1falsenoInput
 131False7185189332
-106false
+109false
 57Press
 58Presstrue
-73DefenseCam0.25false
-72DefenseCam0.25true
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press1_1
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press1_2
 42Char_JunoJunoC1_Trial_Testimony2_Press1_3
-106false
-75RannCoatThinking0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+78RannCoatThinking0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_Testimony2_Press1_4
-75RannCoatNormal0.1
+78RannCoatNormal0.1
 42Char_RannRannCoatC1_Trial_Testimony2_Press1_5
-106false
+109false
 441true
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 440false
 232
 492
@@ -35,30 +35,30 @@
 27true
 42Char_JunoJunoC1_Trial_Testimony2_Testimony_2falsenoInput
 132False36185189363
-106false
+109false
 57Press
 58Presstrue
-75RannCoatHandsOnDesk0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+78RannCoatHandsOnDesk0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press2_1
 42Char_RannRannCoatC1_Trial_Testimony2_Press2_2
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press2_3
 42Char_JunoJunoC1_Trial_Testimony2_Press2_4
 42Char_JunoJunoC1_Trial_Testimony2_Press2_5
-106false
-75RannCoatThinking0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+78RannCoatThinking0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_Testimony2_Press2_6
-106false
+109false
 441true
-75RannCoatNormal0.1
-73WitnessCam
-72WitnessCam
+78RannCoatNormal0.1
+76WitnessCam
+75WitnessCam
 440false
 233
 492
@@ -66,45 +66,45 @@
 27true
 42Char_JunoJunoC1_Trial_Testimony2_Testimony_3falsenoInput
 133False6718518932109
-106false
+109false
 57Press
 58Presstrue
-73DefenseCam0.25false
-72DefenseCam0.25true
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press3_1
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press3_2
 42Char_JunoJunoC1_Trial_Testimony2_Press3_3
-106false
-75RannCoatThinking0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+78RannCoatThinking0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_Testimony2_Press3_4
 42nullnullC1_Trial_Testimony2_Press3_5
-75RannCoatNormal0.1
+78RannCoatNormal0.1
 42nullnullC1_Trial_Testimony2_Press3_6
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press3_7
 42Char_JunoJunoC1_Trial_Testimony2_Press3_8
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_Testimony2_Press3_9
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press3_10
 42Char_JunoJunoC1_Trial_Testimony2_Press3_11
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_Testimony2_Press3_12
 441true
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 440false
 234
 492
@@ -112,30 +112,30 @@
 27true
 42Char_JunoJunoC1_Trial_Testimony2_Testimony_4falsenoInput
 134False11318518963140Evidence/C1_Coat
-106false
+109false
 57Press
 58Presstrue
-73DefenseCam0.25false
-72DefenseCam0.25true
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press4_1
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press4_2
 42Char_JunoJunoC1_Trial_Testimony2_Press4_3
-106false
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial_Testimony2_Press4_4
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press4_5
 42Char_RannRannCoatC1_Trial_Testimony2_Press4_6
-106false
+109false
 441true
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 440false
 235
 492
@@ -143,107 +143,107 @@
 27true
 42Char_JunoJunoC1_Trial_Testimony2_Testimony_5falsenoInput
 135False144185189109167
-106false
+109false
 57Press
 58Presstrue
-73DefenseCam0.25false
-72DefenseCam0.25true
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_Testimony2_Press5_1
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_JunoJunoC1_Trial_Testimony2_Press5_2
 42Char_JunoJunoC1_Trial_Testimony2_Press5_3
-106false
-75RannCoatThinking0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+78RannCoatThinking0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_Testimony2_Press5_4
 42nullnullC1_Trial_Testimony2_Press5_5
-106false
+109false
 441true
-75RannCoatNormal0.1
-73WitnessCam
-72WitnessCam
+78RannCoatNormal0.1
+76WitnessCam
+75WitnessCam
 49167
 231
 27false
 3189
-106false
-75RannCoatThinking0.1
+109false
+78RannCoatThinking0.1
 441true
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 440false
 42nullnullC1_Trial_Testimony2_Loop_1
 42nullnullC1_Trial_Testimony2_Loop_2
-106false
+109false
 441true
-75RannCoatNormal0.1
-73WitnessCam
-72WitnessCam
+78RannCoatNormal0.1
+76WitnessCam
+75WitnessCam
 440false
 492
 231
 27false
 51../Common/ExaminationFail
 492
-106false
+109false
 56null
 57Objection
 58Objectiontrue
 31
 56Evidence
-75RannCoatHandsOnDesk0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+78RannCoatHandsOnDesk0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_C_1
-106false
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial_C_2
-106false
-75RannCoatNormal0.1
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+78RannCoatNormal0.1
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_C_3
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_4
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial_C_5
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_6
 42Char_JudgeJudgeC1_Trial_C_7
 42Char_JudgeJudgeC1_Trial_C_8
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial_C_9
-77JudgeThinking
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeThinking
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgenullC1_Trial_C_10
 42Char_JudgenullC1_Trial_C_11
-75RannCoatHandsOnDesk0.1
-77JudgeSurprise
-81JudgeNormal
+78RannCoatHandsOnDesk0.1
+80JudgeSurprise
+84JudgeNormal
 42Char_JudgeJudgeC1_Trial_C_12
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial_C_13
 42Char_RannRannCoatC1_Trial_C_14
 42Char_RannRannCoatC1_Trial_C_15
 42Char_RannRannCoatC1_Trial_C_16
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_17
 56null
-75RannCoatAngry0.1
-73ProsecutionCam
-72ProsecutionCam
+78RannCoatAngry0.1
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial_C_18
 42Char_RobertRobertC1_Trial_C_19
 42Char_RobertRobertC1_Trial_C_20
@@ -253,102 +253,102 @@
 42Char_RobertRobertC1_Trial_C_24
 42Char_RobertRobertC1_Trial_C_25
 42Char_RobertRobertC1_Trial_C_26
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_C_27
-106false
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial_C_28
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_C_29
-106false
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial_C_30
 42Char_RobertRobertC1_Trial_C_31
-77RobertThinking
-81RobertNormal
+80RobertThinking
+84RobertNormal
 42Char_RobertRobertC1_Trial_C_32
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial_C_33
-106false
-77RobertNormal
-81RobertNormal
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RobertNormal
+84RobertNormal
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial_C_34
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42nullnullC1_Trial_C_35
-77JudgeNormal
-81JudgeNormal
-106false
-72HammerCam
-73HammerCam
-75JudgeStrike
-1160.5
+80JudgeNormal
+84JudgeNormal
+109false
+75HammerCam
+76HammerCam
+78JudgeStrike
+1190.5
 57Gavel
-1160.5
-75JudgeNormal
-73JudgeCam
-72JudgeCam
+1190.5
+78JudgeNormal
+76JudgeCam
+75JudgeCam
 42Char_JudgeJudgeC1_Trial_C_36
 42Char_JudgeJudgeC1_Trial_C_37
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial_C_38
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_39
 42Char_JudgeJudgeC1_Trial_C_40
 42Char_JudgeJudgeC1_Trial_C_41
 42Char_JudgeJudgeC1_Trial_C_42
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial_C_43
-77JudgeAngry
-81JudgeAngry
-72JudgeCam
-73JudgeCam
+80JudgeAngry
+84JudgeAngry
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_44
 42Char_JudgeJudgeC1_Trial_C_45
 42Char_JudgeJudgeC1_Trial_C_46
 42Char_JudgeJudgeC1_Trial_C_47
-77JudgeNormal
-81JudgeNormal
-77RobertThinking
-81RobertNormal
-73ProsecutionCam
-72ProsecutionCam
+80JudgeNormal
+84JudgeNormal
+80RobertThinking
+84RobertNormal
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial_C_48
-75RannCoatNormal0.1
-77RobertNormal
-81RobertNormal
+78RannCoatNormal0.1
+80RobertNormal
+84RobertNormal
 42Char_RobertRobertC1_Trial_C_49
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42nullnullC1_Trial_C_50
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial_C_51
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial_C_52
-72JudgeCam
-73JudgeCam
-75RannCoatThinking0.1
+75JudgeCam
+76JudgeCam
+78RannCoatThinking0.1
 42Char_JudgeJudgeC1_Trial_C_53
 42Char_JudgeJudgeC1_Trial_C_54
 42Char_JudgeJudgeC1_Trial_C_55
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42nullnullC1_Trial_C_56
 42nullnullC1_Trial_C_57
 42nullnullC1_Trial_C_58

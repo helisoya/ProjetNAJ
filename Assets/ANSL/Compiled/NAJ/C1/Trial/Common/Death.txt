@@ -1,26 +1,26 @@
-#A057D5B25831CFF6EE45F4AC47C525C8-2D9306BD4812D6D3E0A23AF161868C94
+#A057D5B25831CFF6EE45F4AC47C525C8-0E8FD9051314F895481F835F46AC9054
 35
 56null
-106false
-72HammerCam
-73HammerCam
-75JudgeStrike
-1160.5
+109false
+75HammerCam
+76HammerCam
+78JudgeStrike
+1190.5
 57Gavel
-1160.5
-75JudgeOnShell
-73JudgeCam
-72JudgeCam
+1190.5
+78JudgeOnShell
+76JudgeCam
+75JudgeCam
 42Char_JudgeJudgeC1_Trial_Death_1
 42Char_JudgeJudgeC1_Trial_Death_2
 42Char_JudgeJudgeC1_Trial_Death_3
-106false
-77RannCoatNormal
-81RannCoatSad
-75RannCoatAngry0.1
+109false
+80RannCoatNormal
+84RannCoatSad
+78RannCoatAngry0.1
 57Guilty
 58Guiltytrue
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial_Death_4
 33NAJMainMenu

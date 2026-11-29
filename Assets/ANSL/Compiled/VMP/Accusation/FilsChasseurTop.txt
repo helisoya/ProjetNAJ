@@ -1,20 +1,20 @@
-#CF00AC15F5987377A9C6C505FA8505CD-2D9306BD4812D6D3E0A23AF161868C94
+#CF00AC15F5987377A9C6C505FA8505CD-0E8FD9051314F895481F835F46AC9054
 340Choice_HelpChasseur1nullnullnullChoice_HelpFils15nullnullnullChoice_StaySilent27nullnullnull
 42Char_LoupGarounullScene_End_HelpChasseur_1
 42Char_LoupGarounullScene_End_HelpChasseur_2
 42Char_LoupGarounullScene_End_HelpChasseur_3
 47512AttackedSame1 == 0 || AttackedSame2 == 0 || AttackedSame1 == AttackedSame2
-74Fils00.5true
-74Humain10.5false
+77Fils00.5true
+77Humain10.5false
 42Char_HumainnullScene_End_HelpChasseur_4
-74Humain00.5true
-74Chasseur10.5false
+77Humain00.5true
+77Chasseur10.5false
 42Char_ChasseurnullScene_End_HelpChasseur_5
 4913
 4913
-114AttackedSame1=2
+117AttackedSame1=2
 4934
-114AttackedSame1=1
+117AttackedSame1=1
 42Char_LoupGarounullScene_End_HelpFils1_1
 42Char_LoupGarounullScene_End_HelpFils1_2
 42Char_LoupGarounullScene_End_HelpFils1_3
@@ -26,11 +26,11 @@
 4925
 66
 4934
-74Fils00.5true
-74Humain10.5false
+77Fils00.5true
+77Humain10.5false
 42Char_HumainnullScene_End_StaySilent_Top_1
-74Humain00.5true
-74Chasseur10.5false
+77Humain00.5true
+77Chasseur10.5false
 42Char_ChasseurnullScene_End_StaySilent_Top_2
 4934
 473537AttackedSame1 != 0 && AttackedSame2 != 0 && AttackedSame1 != AttackedSame2

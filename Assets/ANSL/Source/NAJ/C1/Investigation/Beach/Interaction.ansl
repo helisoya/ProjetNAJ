@@ -2,4 +2,4 @@ setInteractionHidden(Exit;true)
 setInteractionScript(Right;ToWaterfall)
 setInteractionScript(Forward;ToForestStart)
 
-interaction()
+interaction(false)

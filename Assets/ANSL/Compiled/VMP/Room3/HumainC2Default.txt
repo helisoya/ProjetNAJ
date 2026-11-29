@@ -1,4 +1,4 @@
-#5B00CFA8140BE469F00FD02C2188FAD8-2D9306BD4812D6D3E0A23AF161868C94
+#5B00CFA8140BE469F00FD02C2188FAD8-0E8FD9051314F895481F835F46AC9054
 47131ValueHumain >= 1 || ValueFils >= 1
 47228ConfrontedHumainSecret == 1
 42Char_HumainnullTalk_Humain_Friend_1
@@ -15,16 +15,16 @@
 42Char_HumainnullTalk_Humain_Friend_Nice_6
 42Char_LoupGarounullTalk_Humain_Friend_Nice_7
 42nullnullTalk_Humain_Friend_Nice_8
-114ValueHumain+2
+117ValueHumain+2
 4927
-75HumainSad
+78HumainSad
 42Char_LoupGarounullTalk_Humain_Friend_Bad_1
 42Char_LoupGarounullTalk_Humain_Friend_Bad_2
 42Char_HumainnullTalk_Humain_Friend_Bad_3
 42Char_HumainnullTalk_Humain_Friend_Bad_4
 42nullnullTalk_Humain_Friend_Bad_5
-114ValueHumain-1
-114ValueFils-1
+117ValueHumain-1
+117ValueFils-1
 4927
 4930
 51HumainC2DefaultDialog

@@ -1,23 +1,23 @@
-#B7BDBEBF15B6F814C47B4BEF93B6C574-2D9306BD4812D6D3E0A23AF161868C94
+#B7BDBEBF15B6F814C47B4BEF93B6C574-0E8FD9051314F895481F835F46AC9054
 28true
 241truetrue
 42Char_RannRannCoatC1_Trial1_I_Fail_1
-106false
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
-77RannCoatNormal
-81RannCoatOops
-75RannCoatStress0.1
+109false
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
+80RannCoatNormal
+84RannCoatOops
+78RannCoatStress0.1
 42Char_RobertRobertC1_Trial1_I_Fail_2
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42Char_RannRannCoatC1_Trial1_I_Fail_3
 42Char_RannRannCoatC1_Trial1_I_Fail_4true
 57LoseLife
 670.10.25truetrue
-114LifePoints-1
+117LifePoints-1
 471820LifePoints < 0
-114LifePoints=0
+117LifePoints=0
 4921
 4921
 240falsefalse
@@ -27,13 +27,13 @@
 472628LifePoints <= 0
 51../Common/Death
 4939
-77JudgeAngry
-81JudgeAngry
-72JudgeCam
-73JudgeCam
-75RannCoatHandsOnDesk0.1
-77RannCoatNormal
-81RannCoatNeutral
+80JudgeAngry
+84JudgeAngry
+75JudgeCam
+76JudgeCam
+78RannCoatHandsOnDesk0.1
+80RannCoatNormal
+84RannCoatNeutral
 42Char_JudgeJudgeC1_Trial1_I_Fail_6
 42Char_JudgeJudgeC1_Trial1_I_Fail_7
 51IncriminateGerald

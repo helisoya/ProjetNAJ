@@ -14,25 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: VMP_Audio
   m_GUID: 1ea1458d03b9eb9459e3d8ede56acf07
-  m_SerializeEntries:
-  - m_GUID: 028a058bbc989ce4a82317e336563fcf
-    m_Address: Audio/Music/Cycle
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Audio
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: d48e553ca034336429271276a582f0a5
-    m_Address: Audio/Music/Accusation
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Audio
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: f2bf8953cd3287c439e72ff9b29bdbe9
-    m_Address: Audio/Music/Intro
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Audio
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
   m_SchemaSet:

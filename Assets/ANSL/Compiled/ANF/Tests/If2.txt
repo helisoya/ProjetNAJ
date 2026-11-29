@@ -1,15 +1,15 @@
-#A2FA316B252C0E55F220AF37DF9F2199-2D9306BD4812D6D3E0A23AF161868C94
-96TestIf Alt
+#A2FA316B252C0E55F220AF37DF9F2199-0E8FD9051314F895481F835F46AC9054
+99TestIf Alt
 4725random == 0 && random < 1
 52LogSetting to 5
-114random=5
+117random=5
 496
 496
 4779random != 5
 52ErrorShould be at 5
 4912
 52LogIs at 5, removing 1
-114random-1
+117random-1
 4912
 471315random == 4
 52LogIs at 4

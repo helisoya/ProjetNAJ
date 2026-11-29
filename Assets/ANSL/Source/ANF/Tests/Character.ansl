@@ -11,4 +11,4 @@ setCharacterEye(TestCharacter;Mad)
 dialog(Test_Character;TestCharacter;Test_Character_2)
 
 setInteractionScript(TestCharacter;Character_End)
-interaction()
+interaction(false)

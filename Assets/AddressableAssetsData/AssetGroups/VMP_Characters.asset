@@ -14,49 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: VMP_Characters
   m_GUID: d9529aa8994d76a4baa13ce80796da02
-  m_SerializeEntries:
-  - m_GUID: 05c634f74f6469143801a8a05af6ea84
-    m_Address: Characters/Humain
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 35c671ddb2d73b449b0ffc7656716922
-    m_Address: Characters/Boris
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 3c627429028124e49bdeb98d883813c3
-    m_Address: Characters/Rival
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9948b86865b4ae4488b3f9ef706a34e5
-    m_Address: Characters/OulOul
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: a503fd8da4c2118439ef0c50fce6d5cc
-    m_Address: Characters/Chasseur
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: ae53d1fd3ea2abf408f4e311eebee95f
-    m_Address: Characters/Baron
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: eef1141b26c3ad84da3b9c8879a50315
-    m_Address: Characters/Fils
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Characters
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
   m_SchemaSet:

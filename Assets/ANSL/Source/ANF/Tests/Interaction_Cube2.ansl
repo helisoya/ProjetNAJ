@@ -1,4 +1,4 @@
 setInteractionHidden(Test2;true)
 setInteractionScript(Test;Interaction_Cube1)
 
-interaction()
+interaction(false)

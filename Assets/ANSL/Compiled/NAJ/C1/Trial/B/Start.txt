@@ -1,117 +1,117 @@
-#A883B32DC40699B3939E6B729B56285E-2D9306BD4812D6D3E0A23AF161868C94
-95c1_commonc1_trial_B
-96Location_C1_TrialPart2
+#A883B32DC40699B3939E6B729B56285E-0E8FD9051314F895481F835F46AC9054
+98c1_commonc1_trial_B
+99Location_C1_TrialPart2
 56Courthouse
 31
-77RobertNormal
-81RobertNormal
-75RobertNormal0.1
+80RobertNormal
+84RobertNormal
+78RobertNormal0.1
 460false
-77JudgeNormal
-81JudgeNormal
-106false
-72HammerCam
-73HammerCam
-75JudgeStrike
-1160.5
+80JudgeNormal
+84JudgeNormal
+109false
+75HammerCam
+76HammerCam
+78JudgeStrike
+1190.5
 57Gavel
-1160.5
-75JudgeNormal
-73JudgeCam
-72JudgeCam
+1190.5
+78JudgeNormal
+76JudgeCam
+75JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_1
 42Char_JudgeJudgeC1_Trial1_E_2
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial1_E_3
 42Char_RobertRobertC1_Trial1_E_4
 42Char_RobertRobertC1_Trial1_E_5
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_6
-106false
+109false
 441true
 29NovaKaliaSoldierfalseWitnessSpot
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 440false
-1162
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+1192
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial1_E_7
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_8
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_9
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_10
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_11
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_12
-77JudgeThinking
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeThinking
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_13
-77JudgeNormal
-81JudgeNormal
+80JudgeNormal
+84JudgeNormal
 42Char_JudgeJudgeC1_Trial1_E_14
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_15
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_16
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_17
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_18
-106false
-77RobertNormal
-81RobertHappy
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RobertNormal
+84RobertHappy
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertnullC1_Trial1_E_19
-72JudgeCam
-73JudgeCam
-77RobertNormal
-81RobertNormal
+75JudgeCam
+76JudgeCam
+80RobertNormal
+84RobertNormal
 26Evidence/C1_DeathMessageRight
 42Char_JudgeJudgeC1_Trial1_E_20
 57Damage
 670.10.25truetrue
-77JudgeSurprise
-81JudgeNormal
-75JudgeDamageToNormal
+80JudgeSurprise
+84JudgeNormal
+78JudgeDamageToNormal
 42Char_JudgeJudgeC1_Trial1_E_21
 42Char_JudgeJudgeC1_Trial1_E_22
 57Damage
 14
 670.10.25truetrue
-72DefenseCam
-73DefenseCam
-75RannCoatDamageToAngry
-77RannCoatSurprise
-81RannCoatSurprise
+75DefenseCam
+76DefenseCam
+78RannCoatDamageToAngry
+80RannCoatSurprise
+84RannCoatSurprise
 42Char_RannRannCoatC1_Trial1_E_23
 42Char_RannRannCoatC1_Trial1_E_24
 42Char_RannRannCoatC1_Trial1_E_25
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_26
-77RannCoatNormal
-81RannCoatNeutral
-72DefenseCam
-73DefenseCam
-75JudgeHoldingHammer0.1
+80RannCoatNormal
+84RannCoatNeutral
+75DefenseCam
+76DefenseCam
+78JudgeHoldingHammer0.1
 42nullnullC1_Trial1_E_27
 42nullnullC1_Trial1_E_28
 42nullnullC1_Trial1_E_29
 42nullnullC1_Trial1_E_30
 42nullnullC1_Trial1_E_31
-77JudgeNormal
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeNormal
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_32
 57EvidenceInfo
 440.75false
@@ -121,51 +121,51 @@
 440false
 14
 42Char_JudgeJudgeC1_Trial1_E_33
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_34
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_35
-106false
-77RobertAngry
-81RobertAngry
-75RobertAngry0.1
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RobertAngry
+84RobertAngry
+78RobertAngry0.1
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial1_E_36
-106false
-73WitnessCam
-72WitnessCam
+109false
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_37
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_38
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_39
-106false
-77RobertNormal
-81RobertNormal
-75RobertNormal0.1
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RobertNormal
+84RobertNormal
+78RobertNormal0.1
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 26Evidence/C1_DebtReportRight
 42Char_RobertRobertC1_Trial1_E_41
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_42
 57Damage
 670.10.25truetrue
-77JudgeSurprise
-81JudgeNormal
-75JudgeDamageToHoldingHammer
+80JudgeSurprise
+84JudgeNormal
+78JudgeDamageToHoldingHammer
 42Char_JudgeJudgeC1_Trial1_E_43
 42Char_JudgeJudgeC1_Trial1_E_44
 14
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_45
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_46
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_47
-77JudgeThinking
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeThinking
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_48
 57EvidenceInfo
 440.75false
@@ -174,163 +174,163 @@
 42nullnullC1_Trial_Evidence_DebtPapers_1
 440false
 14
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial1_E_49
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_50
-106false
-77RobertAngry
-81RobertAngry
-75RobertAngry0.1
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RobertAngry
+84RobertAngry
+78RobertAngry0.1
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial1_E_51
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_52
-106false
-75JudgeNormal0.1
-75RobertNormal0.1
-77RobertNormal
-81RobertNormal
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+78JudgeNormal0.1
+78RobertNormal0.1
+80RobertNormal
+84RobertNormal
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial1_E_53
 42Char_RobertRobertC1_Trial1_E_54
-77JudgeSurprise
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeSurprise
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_55
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial1_E_56
 42Char_RobertRobertC1_Trial1_E_57
-72JudgeCam
-73JudgeCam
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_58
-73ProsecutionCam
-72ProsecutionCam
+76ProsecutionCam
+75ProsecutionCam
 42Char_RobertRobertC1_Trial1_E_59
 42Char_RobertRobertC1_Trial1_E_60
 42Char_RobertRobertC1_Trial1_E_61
-75RannCoatNormal0.1
-77JudgeNormal
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+78RannCoatNormal0.1
+80JudgeNormal
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_62
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42nullnullC1_Trial1_E_63
 42nullnullC1_Trial1_E_64
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_65
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_66
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_67
-106false
-73DefenseCam0.25false
-72DefenseCam0.25true
+109false
+76DefenseCam0.25false
+75DefenseCam0.25true
 42Char_RannRannCoatC1_Trial1_E_68
-106false
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_69
-77JudgeSurprise
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeSurprise
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_70
 42Char_JudgeJudgeC1_Trial1_E_71
 42Char_JudgeJudgeC1_Trial1_E_72
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_73
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_74
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_75
-77JudgeThinking
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeThinking
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_76
-77JudgeNormal
-81JudgeNormal
+80JudgeNormal
+84JudgeNormal
 42Char_JudgeJudgeC1_Trial1_E_77
 42Char_JudgeJudgeC1_Trial1_E_78
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_79
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_80
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_80b
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_80c
-106false
-77RannCoatNormal
-81RannCoatNeutral
-75RannCoatHandsOnDesk0.1
-73ProsecutionCam0.25false
-72ProsecutionCam0.25true
+109false
+80RannCoatNormal
+84RannCoatNeutral
+78RannCoatHandsOnDesk0.1
+76ProsecutionCam0.25false
+75ProsecutionCam0.25true
 42Char_RobertRobertC1_Trial1_E_80d
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42nullnullC1_Trial1_E_81
 42nullnullC1_Trial1_E_82
-106false
+109false
 441true
-82NovaKaliaSoldierWitnessLeftSpot
-83NovaKaliaSoldierWitnessLeftSpot
+85NovaKaliaSoldierWitnessLeftSpot
+86NovaKaliaSoldierWitnessLeftSpot
 29GeraldNoCoatfalseWitnessSpot
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 440false
-1162
-72JudgeCam
-73JudgeCam
+1192
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_83
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_GeraldGeraldNoCoatC1_Trial1_E_84
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 57Damage
 670.10.25truetrue
-75RannCoatDamageToAngry
-77RannCoatSurprise
-81RannCoatSurprise
+78RannCoatDamageToAngry
+80RannCoatSurprise
+84RannCoatSurprise
 42Char_RannRannCoatC1_Trial1_E_85
-106false
-77GeraldNoCoatWink
-81GeraldNoCoatNormal
-73WitnessCam0.25false
-72WitnessCam0.25true
+109false
+80GeraldNoCoatWink
+84GeraldNoCoatNormal
+76WitnessCam0.25false
+75WitnessCam0.25true
 42Char_GeraldGeraldNoCoatC1_Trial1_E_86
-72DefenseCam
-73DefenseCam
+75DefenseCam
+76DefenseCam
 42nullnullC1_Trial1_E_87
 42nullnullC1_Trial1_E_88
 42nullnullC1_Trial1_E_89
-77GeraldNoCoatNormal
-81GeraldNoCoatNormal
-73WitnessLeftCam0.25false
-72WitnessLeftCam0.25true
+80GeraldNoCoatNormal
+84GeraldNoCoatNormal
+76WitnessLeftCam0.25false
+75WitnessLeftCam0.25true
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_90
 42Char_PolicemanNovaKaliaSoldierC1_Trial1_E_91
-77JudgeSurprise
-81JudgeNormal
-72JudgeCam
-73JudgeCam
+80JudgeSurprise
+84JudgeNormal
+75JudgeCam
+76JudgeCam
 42Char_JudgeJudgeC1_Trial1_E_92
-77JudgeNormal
-81JudgeNormal
+80JudgeNormal
+84JudgeNormal
 42Char_JudgeJudgeC1_Trial1_E_93
 42Char_JudgeJudgeC1_Trial1_E_94
-73WitnessCam
-72WitnessCam
+76WitnessCam
+75WitnessCam
 42Char_GeraldGeraldNoCoatC1_Trial1_E_95
 42Char_GeraldGeraldNoCoatC1_Trial1_E_96
 51Testimony3

@@ -14,25 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: VMP_Backgrounds
   m_GUID: 5cd4e2071bcd49249b0f69bbdefe86b5
-  m_SerializeEntries:
-  - m_GUID: 4e732881f75ebfe40b231386482f2f6c
-    m_Address: Backgrounds/Room3
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Scenes
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 68b58d6dfa47f094a984bf2e20ae9b2a
-    m_Address: Backgrounds/Room1
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Scenes
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9aacb38c59ea11b42a3edfb9ba015349
-    m_Address: Backgrounds/Room2
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Scenes
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
   m_SchemaSet:
