@@ -104,7 +104,8 @@ namespace ANF.Scene
         /// <param name="value">The new value</param>
         /// <param name="immediate">True if the change is immediate</param>
         /// <param name="transitionDuration">The transition duration if not immediate</param>
-        public void SetFloat(string parameterName, float value, bool immediate = true, float transitionDuration = 0.5f)
+        /// <param name="easing">The transition easing if not immediate</param>
+        public void SetFloat(string parameterName, float value, bool immediate = true, float transitionDuration = 0.5f, ANFLerpEase easing = ANFLerpEase.None)
         {
             int index = FindParameterIndex(parameterName);
             if (index == -1)
@@ -119,7 +120,7 @@ namespace ANF.Scene
             }
             else
             {
-                lerps[index].StartLerp(animator.GetFloat(parameterName), value, skipModeEnabled ? 0.1f : transitionDuration);
+                lerps[index].StartLerp(animator.GetFloat(parameterName), value, skipModeEnabled ? 0.1f : transitionDuration, easing);
             }
         }
 

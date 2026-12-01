@@ -227,7 +227,8 @@ namespace ANF.Scene
         /// <param name="position">The new position</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The movement's duration if not immediate</param>
-        public void SetPosition(Vector3 position, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The movement's easing if not immediate</param>
+        public void SetPosition(Vector3 position, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -242,7 +243,7 @@ namespace ANF.Scene
                 if (lerpPosition == null)
                     lerpPosition = new LerpInstanceVector3();
 
-                lerpPosition.StartLerp(cameraTransform.position, position, skipModeEnabled ? 0.1f : duration);
+                lerpPosition.StartLerp(cameraTransform.position, position, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 
@@ -252,7 +253,8 @@ namespace ANF.Scene
         /// <param name="position">The new euler angles</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The movement's duration if not immediate</param>
-        public void SetRotation(Vector3 eulerAngles, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The movement's easing if not immediate</param>
+        public void SetRotation(Vector3 eulerAngles, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -267,7 +269,7 @@ namespace ANF.Scene
                 if (lerpRotation == null)
                     lerpRotation = new LerpInstanceVector3();
 
-                lerpRotation.StartLerp(currentRotation, eulerAngles, skipModeEnabled ? 0.1f : duration);
+                lerpRotation.StartLerp(currentRotation, eulerAngles, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 
@@ -326,7 +328,7 @@ namespace ANF.Scene
                 Vector3 target = ComputeCameraManualRotation().eulerAngles;
 
                 if (Rotating)
-                    lerpRotation.StartLerp(target, lerpRotation.target, lerpRotation.transitionDuration * (1.0f - lerpRotation.t));
+                    lerpRotation.StartLerp(target, lerpRotation.target, lerpRotation.transitionDuration * (1.0f - lerpRotation.t), lerpRotation.easing);
                 else
                     SetRotation(target);
             }

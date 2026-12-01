@@ -1,5 +1,6 @@
 using Leguar.TotalJSON;
 using ANF.Scene;
+using ANF.Utils;
 
 namespace ANF.ANSL
 {
@@ -7,11 +8,12 @@ namespace ANF.ANSL
     /// The Set Skybox function can be used to change the skybox
     /// </summary>
     [ANSLFunctionAttribute(
-        
+
         functionBody: "setSkybox",
         functionAutoComplete: new string[] {
             "setSkybox(Skybox)",
-            "setSkybox(Skybox;Duration;WaitForEnd)"
+            "setSkybox(Skybox;Duration;WaitForEnd)",
+            "setSkybox(Skybox;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Changes the current background's skybox")]
     public class SetSkyboxFunction : ANSLFunction
@@ -23,7 +25,8 @@ namespace ANF.ANSL
         {
             return new FunctionParameterType[][] {
                 new FunctionParameterType[]{FunctionParameterType.STRING },
-                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL }
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL },
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING }
             };
         }
 
@@ -34,19 +37,26 @@ namespace ANF.ANSL
             {
                 bool immediate = parameters.GetTemplateId() == 0;
                 float duration = 2.0f;
+                ANFLerpEase easing = ANFLerpEase.None;
 
-                if(!immediate)
+                if (!immediate)
                 {
                     if (!parameters.GetParameter(1, out duration))
                         duration = 2.0f;
 
-                    parameters.GetParameter(2, out waitForEnd);
+                    if (!parameters.GetParameter(2, out waitForEnd))
+                        waitForEnd = false;
+
+                    if (parameters.GetParameter(3, out string easingStr))
+                        easing = ANFUtils.ParseEasing(easingStr);
+                    else
+                        easing = ANFLerpEase.None;
                 }
 
-                backgroundManager.SetSkybox(skybox,immediate,duration);
+                backgroundManager.SetSkybox(skybox, immediate, duration, easing);
             }
 
-            if(!waitForEnd)
+            if (!waitForEnd)
                 EndProcess();
         }
 
@@ -55,7 +65,7 @@ namespace ANF.ANSL
             if (backgroundManager == null)
                 manager.GetWorld().GetComponent<BackgroundManager>(out backgroundManager);
 
-            if(backgroundManager != null && waitForEnd)
+            if (backgroundManager != null && waitForEnd)
             {
                 waitForEnd = backgroundManager.lerpingSkybox;
             }

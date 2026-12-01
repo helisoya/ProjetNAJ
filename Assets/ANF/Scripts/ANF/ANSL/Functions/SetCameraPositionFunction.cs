@@ -1,4 +1,5 @@
 using ANF.Scene;
+using ANF.Utils;
 using Leguar.TotalJSON;
 using UnityEngine;
 
@@ -14,10 +15,13 @@ namespace ANF.ANSL
         functionAutoComplete: new string[] {
             "setCameraPosition(X;Y;Z)",
             "setCameraPosition(X;Y;Z;Duration;WaitForEnd)",
+            "setCameraPosition(X;Y;Z;Duration;WaitForEnd;Easing)",
             "setCameraPosition(Marker)",
             "setCameraPosition(Marker;Duration;WaitForEnd)",
+            "setCameraPosition(Marker;Duration;WaitForEnd;Easing)",
             "setCameraPosition(default)",
-            "setCameraPosition(default;Duration;WaitForEnd)"
+            "setCameraPosition(default;Duration;WaitForEnd)",
+            "setCameraPosition(default;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Moves the camera")]
     public class SetCameraPositionFunction : ANSLFunction
@@ -31,8 +35,11 @@ namespace ANF.ANSL
                 new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT },
                 new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL },
+                new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING },
                 new FunctionParameterType[]{FunctionParameterType.STRING },
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING},
             };
         }
 
@@ -44,9 +51,10 @@ namespace ANF.ANSL
                 Vector3 position = Vector3.zero;
                 float duration = 1.0f;
                 bool waitForEnd = false;
-                bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 2;
+                bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 3;
+                ANFLerpEase easing = ANFLerpEase.None;
 
-                if (parameters.GetTemplateId() <= 1)
+                if (parameters.GetTemplateId() <= 2)
                 {
                     // Explicit
                     if (parameters.GetParameter(0, out float x) &&
@@ -56,13 +64,18 @@ namespace ANF.ANSL
                         position = new Vector3(x, y, z);
                     }
 
-                    if (parameters.GetTemplateId() == 1)
+                    if (!immediate)
                     {
                         if (!parameters.GetParameter(4, out waitForEnd))
                             waitForEnd = false;
 
                         if (!parameters.GetParameter(3, out duration))
                             duration = 1.0f;
+
+                        if (parameters.GetParameter(5, out string easingStr))
+                            easing = ANFUtils.ParseEasing(easingStr);
+                        else
+                            easing = ANFLerpEase.None;
                     }
                 }
                 else
@@ -85,18 +98,23 @@ namespace ANF.ANSL
                             }
                         }
 
-                        if (parameters.GetTemplateId() == 3)
+                        if (!immediate)
                         {
                             if (!parameters.GetParameter(2, out waitForEnd))
                                 waitForEnd = false;
 
                             if (!parameters.GetParameter(1, out duration))
                                 duration = 1.0f;
+
+                            if (parameters.GetParameter(3, out string easingStr))
+                                easing = ANFUtils.ParseEasing(easingStr);
+                            else
+                                easing = ANFLerpEase.None;
                         }
                     }
                 }
 
-                cameraController.SetPosition(position, immediate, duration);
+                cameraController.SetPosition(position, immediate, duration, easing);
                 waitingForObject = !immediate && waitForEnd;
                 endProcess = !waitingForObject;
 

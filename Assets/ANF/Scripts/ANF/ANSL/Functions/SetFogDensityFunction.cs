@@ -1,4 +1,5 @@
 using ANF.Scene;
+using ANF.Utils;
 using Leguar.TotalJSON;
 using UnityEngine;
 
@@ -14,6 +15,7 @@ namespace ANF.ANSL
         functionAutoComplete: new string[] {
             "setFogDensity(Density)",
             "setFogDensity(Density;Duration;WaitForEnd)",
+            "setFogDensity(Density;Duration;WaitForEnd;Easing)",
         },
         functionDesc: "Changes the fog's density")]
     public class SetFogDensityFunction : ANSLFunction
@@ -26,6 +28,7 @@ namespace ANF.ANSL
             return new FunctionParameterType[][] {
                 new FunctionParameterType[]{FunctionParameterType.FLOAT },
                 new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING},
             };
         }
 
@@ -38,17 +41,23 @@ namespace ANF.ANSL
                 float duration = 1.0f;
                 bool waitForEnd = false;
                 bool immediate = parameters.GetTemplateId() == 0;
+                ANFLerpEase easing = ANFLerpEase.None;
 
-                if (parameters.GetTemplateId() == 1)
+                if (!immediate)
                 {
-                    if (!parameters.GetParameter(4, out waitForEnd))
+                    if (!parameters.GetParameter(2, out waitForEnd))
                         waitForEnd = false;
 
-                    if (!parameters.GetParameter(3, out duration))
+                    if (!parameters.GetParameter(1, out duration))
                         duration = 1.0f;
+
+                    if (parameters.GetParameter(3, out string easingStr))
+                        easing = ANFUtils.ParseEasing(easingStr);
+                    else
+                        easing = ANFLerpEase.None;
                 }
 
-                fogController.SetFogDensity(density, immediate, duration);
+                fogController.SetFogDensity(density, immediate, duration, easing);
                 waitingForObject = !immediate && waitForEnd;
                 endProcess = !waitingForObject;
             }

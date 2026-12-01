@@ -120,14 +120,14 @@ namespace ANF.Scene
         /// Changes the current background's skybox
         /// </summary>
         /// <param name="skyboxName">The skybox data's name</param>
-        public void SetSkybox(string skyboxName, bool immediate = true, float transitionDuration = 2.0f)
+        public void SetSkybox(string skyboxName, bool immediate = true, float transitionDuration = 2.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (!string.IsNullOrEmpty(skyboxName) && resourceManager != null)
             {
                 SkyboxData data = resourceManager.GetResource<SkyboxData>(skyboxDataPath + skyboxName);
                 if (data != null)
                 {
-                    SetSkybox(data, immediate, transitionDuration);
+                    SetSkybox(data, immediate, transitionDuration, easing);
                 }
             }
         }
@@ -169,7 +169,10 @@ namespace ANF.Scene
         /// Changes the current background's skybox
         /// </summary>
         /// <param name="skyboxData">The skybox data</param>
-        public void SetSkybox(SkyboxData skyboxData, bool immediate = true, float transitionDuration = 2.0f)
+        /// <param name="immediate">True if immediate</param>
+        /// <param name="transitionDuration">The transition's duration</param>
+        /// <param name="easing">The transition's easing</param>
+        public void SetSkybox(SkyboxData skyboxData, bool immediate = true, float transitionDuration = 2.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (skyboxData == null)
                 return;
@@ -212,12 +215,12 @@ namespace ANF.Scene
                 if (lerpSkybox == null)
                     lerpSkybox = new LerpInstanceFloat();
 
-                lerpSkybox.StartLerp(0, 1, skipModeEnabled ? 0.1f : transitionDuration);
+                lerpSkybox.StartLerp(0, 1, skipModeEnabled ? 0.1f : transitionDuration, easing);
 
                 if (lerpSunColor == null)
                     lerpSunColor = new LerpInstanceColor();
 
-                lerpSunColor.StartLerp(currentCachedData.lastSkyboxData.sunColor, skyboxData.sunColor, skipModeEnabled ? 0.1f : transitionDuration);
+                lerpSunColor.StartLerp(currentCachedData.lastSkyboxData.sunColor, skyboxData.sunColor, skipModeEnabled ? 0.1f : transitionDuration, easing);
             }
 
             currentCachedData.currentSkyboxData = skyboxData;

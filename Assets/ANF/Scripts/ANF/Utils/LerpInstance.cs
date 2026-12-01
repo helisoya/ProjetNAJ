@@ -1,8 +1,47 @@
 using Leguar.TotalJSON;
+using Unity.VisualScripting;
 using UnityEngine;
 
 namespace ANF.Utils
 {
+    /// <summary>
+	/// The ANF Lerp Easing
+	/// </summary>
+    public enum ANFLerpEase
+    {
+        None,
+        InSine,
+        OutSine,
+        InOutSine,
+        InQuad,
+        OutQuad,
+        InOutQuad,
+        InCubic,
+        OutCubic,
+        InOutCubic,
+        InQuart,
+        OutQuart,
+        InOutQuart,
+        InQuint,
+        OutQuint,
+        InOutQuint,
+        InExpo,
+        OutExpo,
+        InOutExpo,
+        InCirc,
+        OutCirc,
+        InOutCirc,
+        InBack,
+        OutBack,
+        InOutBack,
+        InElastic,
+        OutElastic,
+        InOutElastic,
+        InBounce,
+        OutBounce,
+        InOutBounce,
+    }
+
     /// <summary>
 	/// Represents an instance of a lerp
 	/// </summary>
@@ -12,6 +51,8 @@ namespace ANF.Utils
         public float t { get; protected set; }
         public Type target { get; protected set; }
         public float transitionDuration { get; protected set; }
+        public ANFLerpEase easing { get; protected set; }
+        protected Type currentValue;
 
         public bool lerping { get; protected set; }
 
@@ -21,13 +62,25 @@ namespace ANF.Utils
 		/// <param name="startValue">The start value</param>
 		/// <param name="targetValue">The target value</param>
 		/// <param name="duration">The transition duration</param>
-        public void StartLerp(Type startValue, Type targetValue, float duration)
+        /// <param name="easing">The easing to use</param>
+        public void StartLerp(Type startValue, Type targetValue, float duration, ANFLerpEase easing = ANFLerpEase.None)
         {
             lerping = true;
             t = 0;
             start = startValue;
             target = targetValue;
             transitionDuration = duration;
+            this.easing = easing;
+            currentValue = startValue;
+        }
+
+        /// <summary>
+		/// Changes the easing in use for this 
+		/// </summary>
+		/// <param name="easing">The new easing to use</param>
+        public void ChangeEasing(ANFLerpEase easing)
+        {
+            this.easing = easing;
         }
 
         /// <summary>
@@ -51,7 +104,10 @@ namespace ANF.Utils
         /// Gets the current value
         /// </summary>
         /// <returns>The current value</returns>
-        public abstract Type Get();
+        public Type Get()
+        {
+            return currentValue;
+        }
 
         /// <summary>
         /// Updates the lerp
@@ -67,6 +123,8 @@ namespace ANF.Utils
             json.Add("t", t);
             json.Add("target", target);
             json.Add("transitionDuration", transitionDuration);
+            json.Add("easing", (int)easing);
+            json.Add("currentValue", currentValue);
         }
 
         public abstract void Load(JSON json);
@@ -79,6 +137,10 @@ namespace ANF.Utils
     {
         public override void Load(JSON json)
         {
+            if (json.ContainsKey("easing"))
+                easing = (ANFLerpEase)json.GetInt("easing");
+            if (json.ContainsKey("currentValue"))
+                currentValue = json.GetFloat("currentValue");
             if (json.ContainsKey("lerping"))
                 lerping = json.GetBool("lerping");
             if (json.ContainsKey("target"))
@@ -91,24 +153,18 @@ namespace ANF.Utils
                 transitionDuration = json.GetFloat("transitionDuration");
         }
 
-        public override float Get()
-        {
-            return Mathf.Lerp(start, target, t);
-        }
-
         public override float Update()
         {
-            float result = 1.0f;
             if (lerping)
             {
                 t += Time.deltaTime / transitionDuration;
-                result = Get();
+                currentValue = Mathf.Lerp(start, target, ANFUtils.ApplyEasing(t, easing));
 
                 if (t >= 1.0f)
                     lerping = false;
             }
 
-            return result;
+            return currentValue;
         }
     }
 
@@ -119,6 +175,10 @@ namespace ANF.Utils
     {
         public override void Load(JSON json)
         {
+            if (json.ContainsKey("easing"))
+                easing = (ANFLerpEase)json.GetInt("easing");
+            if (json.ContainsKey("currentValue"))
+                currentValue = json.GetJArray("currentValue").AsVector2();
             if (json.ContainsKey("lerping"))
                 lerping = json.GetBool("lerping");
             if (json.ContainsKey("target"))
@@ -131,24 +191,18 @@ namespace ANF.Utils
                 transitionDuration = json.GetFloat("transitionDuration");
         }
 
-        public override Vector2 Get()
-        {
-            return Vector2.Lerp(start, target, t);
-        }
-
         public override Vector2 Update()
         {
-            Vector2 result = Vector2.one;
             if (lerping)
             {
                 t += Time.deltaTime / transitionDuration;
-                result = Get();
+                currentValue = Vector2.Lerp(start, target, ANFUtils.ApplyEasing(t, easing));
 
                 if (t >= 1.0f)
                     lerping = false;
             }
 
-            return result;
+            return currentValue;
         }
     }
 
@@ -159,6 +213,10 @@ namespace ANF.Utils
     {
         public override void Load(JSON json)
         {
+            if (json.ContainsKey("easing"))
+                easing = (ANFLerpEase)json.GetInt("easing");
+            if (json.ContainsKey("currentValue"))
+                currentValue = json.GetJArray("currentValue").AsVector3();
             if (json.ContainsKey("lerping"))
                 lerping = json.GetBool("lerping");
             if (json.ContainsKey("target"))
@@ -171,24 +229,18 @@ namespace ANF.Utils
                 transitionDuration = json.GetFloat("transitionDuration");
         }
 
-        public override Vector3 Get()
-        {
-            return Vector3.Lerp(start, target, t);
-        }
-
         public override Vector3 Update()
         {
-            Vector3 result = Vector3.one;
             if (lerping)
             {
                 t += Time.deltaTime / transitionDuration;
-                result = Get();
+                currentValue = Vector3.Lerp(start, target, ANFUtils.ApplyEasing(t, easing));
 
                 if (t >= 1.0f)
                     lerping = false;
             }
 
-            return result;
+            return currentValue;
         }
     }
 
@@ -199,6 +251,10 @@ namespace ANF.Utils
     {
         public override void Load(JSON json)
         {
+            if (json.ContainsKey("easing"))
+                easing = (ANFLerpEase)json.GetInt("easing");
+            if (json.ContainsKey("currentValue"))
+                currentValue = json.GetJArray("currentValue").AsColor();
             if (json.ContainsKey("lerping"))
                 lerping = json.GetBool("lerping");
             if (json.ContainsKey("target"))
@@ -211,24 +267,18 @@ namespace ANF.Utils
                 transitionDuration = json.GetFloat("transitionDuration");
         }
 
-        public override Color Get()
-        {
-            return Color.Lerp(start, target, t);
-        }
-
         public override Color Update()
         {
-            Color result = Color.white;
             if (lerping)
             {
                 t += Time.deltaTime / transitionDuration;
-                result = Get();
+                currentValue = Color.Lerp(start, target, ANFUtils.ApplyEasing(t, easing));
 
                 if (t >= 1.0f)
                     lerping = false;
             }
 
-            return result;
+            return currentValue;
         }
     }
 
@@ -239,6 +289,10 @@ namespace ANF.Utils
     {
         public override void Load(JSON json)
         {
+            if (json.ContainsKey("easing"))
+                easing = (ANFLerpEase)json.GetInt("easing");
+            if (json.ContainsKey("currentValue"))
+                currentValue = json.GetJArray("currentValue").AsQuaternion();
             if (json.ContainsKey("lerping"))
                 lerping = json.GetBool("lerping");
             if (json.ContainsKey("target"))
@@ -251,24 +305,18 @@ namespace ANF.Utils
                 transitionDuration = json.GetFloat("transitionDuration");
         }
 
-        public override Quaternion Get()
-        {
-            return Quaternion.Lerp(start, target, t);
-        }
-
         public override Quaternion Update()
         {
-            Quaternion result = Quaternion.identity;
             if (lerping)
             {
                 t += Time.deltaTime / transitionDuration;
-                result = Get();
+                currentValue = Quaternion.Lerp(start, target, ANFUtils.ApplyEasing(t, easing));
 
                 if (t >= 1.0f)
                     lerping = false;
             }
 
-            return result;
+            return currentValue;
         }
     }
 }

@@ -1,6 +1,7 @@
 using Leguar.TotalJSON;
 using UnityEngine;
 using ANF.GUI;
+using ANF.Utils;
 
 namespace ANF.ANSL
 {
@@ -8,11 +9,12 @@ namespace ANF.ANSL
     /// The Fade Color Fg function can be used to change the foreground's fade color over time
     /// </summary>
     [ANSLFunctionAttribute(
-        
+
         functionBody: "fadeFgColor",
         functionAutoComplete: new string[] {
             "fadeFgColor(R;G;B;A;WaitForEnd)",
-            "fadeFgColor(R;G;B;A;WaitForEnd;Duration)"
+            "fadeFgColor(R;G;B;A;WaitForEnd;Duration)",
+            "fadeFgColor(R;G;B;A;WaitForEnd;Duration;Easing)"
         },
         functionDesc: "Changes the color of the foreground fade over time")]
     public class FadeFgColorFunction : ANSLFunction
@@ -26,7 +28,9 @@ namespace ANF.ANSL
                 new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
                 new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
-                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.FLOAT }
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.FLOAT },
+                                    new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.FLOAT, FunctionParameterType.STRING }
             };
         }
 
@@ -40,10 +44,16 @@ namespace ANF.ANSL
                 manager.GetGUIManager().GetComponent<Fade>("fadeFg", out currentFade))
             {
                 float duration;
+                ANFLerpEase easing;
                 if (!parameters.GetParameter(5, out duration))
                     duration = 1.0f;
 
-                currentFade.FadeColorTo(new Color(r, g, b, a), false, duration);
+                if (parameters.GetParameter(6, out string easingStr))
+                    easing = ANFUtils.ParseEasing(easingStr);
+                else
+                    easing = ANFLerpEase.None;
+
+                currentFade.FadeColorTo(new Color(r, g, b, a), false, duration, easing);
             }
 
             if (!waitingForFading || !currentFade)

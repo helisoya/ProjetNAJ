@@ -119,7 +119,8 @@ namespace ANF.Scene
         /// <param name="weight">The new weight</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The lerp's duration if not immediate</param>
-        public void SetVolume(string volumeName, float weight, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The lerp's easing if not immediate</param>
+        public void SetVolume(string volumeName, float weight, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (!volumeData.TryGetValue(volumeName, out VolumeData data))
                 return;
@@ -132,7 +133,7 @@ namespace ANF.Scene
             }
             else
             {
-                data.lerp.StartLerp(data.currentValue, weight, skipModeEnabled ? 0.1f : duration);
+                data.lerp.StartLerp(data.currentValue, weight, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 

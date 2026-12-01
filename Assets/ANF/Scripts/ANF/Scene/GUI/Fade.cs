@@ -56,7 +56,8 @@ namespace ANF.GUI
 		/// <param name="target">The Alpha target</param>
 		/// <param name="immediate">True if the transition should be immediate</param>
 		/// <param name="transitionDuration">The transition's duration if not immediate</param>
-        public void FadeAlphaTo(float target, bool immediate = false, float transitionDuration = 1.0f)
+        /// <param name="easing">The transition's easing</param>
+        public void FadeAlphaTo(float target, bool immediate = false, float transitionDuration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -69,7 +70,7 @@ namespace ANF.GUI
                 if (lerpAlpha == null)
                     lerpAlpha = new LerpInstanceFloat();
 
-                lerpAlpha.StartLerp(canvasGroup.alpha, target, skipModeEnabled ? 0.1f : transitionDuration);
+                lerpAlpha.StartLerp(canvasGroup.alpha, target, skipModeEnabled ? 0.1f : transitionDuration, easing);
             }
         }
 
@@ -79,7 +80,8 @@ namespace ANF.GUI
         /// <param name="target">The color target</param>
         /// <param name="immediate">True if the transition should be immediate</param>
         /// <param name="transitionDuration">The transition's duration if not immediate</param>
-        public void FadeColorTo(Color target, bool immediate = false, float transitionDuration = 1.0f)
+        /// <param name="easing">The transition's easing</param>
+        public void FadeColorTo(Color target, bool immediate = false, float transitionDuration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -92,7 +94,7 @@ namespace ANF.GUI
                 if (lerpColor == null)
                     lerpColor = new LerpInstanceColor();
 
-                lerpColor.StartLerp(fadeImg.color, target, skipModeEnabled ? 0.1f : transitionDuration);
+                lerpColor.StartLerp(fadeImg.color, target, skipModeEnabled ? 0.1f : transitionDuration, easing);
             }
         }
 

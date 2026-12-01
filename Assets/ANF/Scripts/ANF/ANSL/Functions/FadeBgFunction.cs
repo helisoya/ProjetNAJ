@@ -1,5 +1,6 @@
 using Leguar.TotalJSON;
 using ANF.GUI;
+using ANF.Utils;
 
 namespace ANF.ANSL
 {
@@ -7,11 +8,12 @@ namespace ANF.ANSL
     /// The Fade Bg function can be used to fade the background
     /// </summary>
     [ANSLFunctionAttribute(
-        
+
         functionBody: "fadeBg",
         functionAutoComplete: new string[] {
             "fadeBg(Alpha;WaitForEnd)",
-            "fadeBg(Alpha;WaitForEnd;Duration)" },
+            "fadeBg(Alpha;WaitForEnd;Duration)",
+            "fadeBg(Alpha;WaitForEnd;Duration;Easing)" },
         functionDesc: "Fades the Background to a specific value")]
     public class FadeBgFunction : ANSLFunction
     {
@@ -23,6 +25,7 @@ namespace ANF.ANSL
             return new FunctionParameterType[][] {
                 new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
                 new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.FLOAT},
+                new FunctionParameterType[]{FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.FLOAT, FunctionParameterType.STRING},
             };
         }
 
@@ -32,14 +35,20 @@ namespace ANF.ANSL
                 parameters.GetParameter(1, out waitingForFading))
             {
                 float duration;
+                ANFLerpEase easing;
 
                 if (!parameters.GetParameter(2, out duration))
                     duration = 1.0f;
 
+                if (parameters.GetParameter(3, out string easingStr))
+                    easing = ANFUtils.ParseEasing(easingStr);
+                else
+                    easing = ANFLerpEase.None;
+
                 manager.GetGUIManager().GetComponent<Fade>("fadeBg", out currentFade);
 
                 if (currentFade != null)
-                    currentFade.FadeAlphaTo(target, false, duration);
+                    currentFade.FadeAlphaTo(target, false, duration, easing);
 
                 if (!waitingForFading || currentFade == null)
                     EndProcess();

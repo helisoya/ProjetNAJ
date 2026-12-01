@@ -122,7 +122,8 @@ namespace ANF.Scene
         /// <param name="Color">The new color</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The lerp's duration if not immediate</param>
-        public void SetFogColor(Color color, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The lerp's easing if not immediate</param>
+        public void SetFogColor(Color color, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -137,7 +138,7 @@ namespace ANF.Scene
                 if (lerpColor == null)
                     lerpColor = new LerpInstanceColor();
 
-                lerpColor.StartLerp(currentColor, color, skipModeEnabled ? 0.1f : duration);
+                lerpColor.StartLerp(currentColor, color, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 
@@ -147,7 +148,8 @@ namespace ANF.Scene
         /// <param name="density">The new density</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The lerp's duration if not immediate</param>
-        public void SetFogDensity(float density, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The lerp's easing if not immediate</param>
+        public void SetFogDensity(float density, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -162,7 +164,7 @@ namespace ANF.Scene
                 if (lerpDensity == null)
                     lerpDensity = new LerpInstanceFloat();
 
-                lerpDensity.StartLerp(currentDensity, density, skipModeEnabled ? 0.1f : duration);
+                lerpDensity.StartLerp(currentDensity, density, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 
@@ -172,7 +174,8 @@ namespace ANF.Scene
         /// <param name="intensity">The new intensity</param>
         /// <param name="immediate">True if the change must be immediate</param>
         /// <param name="duration">The lerp's duration if not immediate</param>
-        public void SetAmbientIntensity(float intensity, bool immediate = true, float duration = 1.0f)
+        /// <param name="easing">The lerp's easing if not immediate</param>
+        public void SetAmbientIntensity(float intensity, bool immediate = true, float duration = 1.0f, ANFLerpEase easing = ANFLerpEase.None)
         {
             if (immediate)
             {
@@ -187,7 +190,7 @@ namespace ANF.Scene
                 if (lerpAmbientIntensity == null)
                     lerpAmbientIntensity = new LerpInstanceFloat();
 
-                lerpAmbientIntensity.StartLerp(currentAmbientIntensity, intensity, skipModeEnabled ? 0.1f : duration);
+                lerpAmbientIntensity.StartLerp(currentAmbientIntensity, intensity, skipModeEnabled ? 0.1f : duration, easing);
             }
         }
 

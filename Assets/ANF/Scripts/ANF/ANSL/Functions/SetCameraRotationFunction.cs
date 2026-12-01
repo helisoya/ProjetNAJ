@@ -1,4 +1,5 @@
 using ANF.Scene;
+using ANF.Utils;
 using Leguar.TotalJSON;
 using UnityEngine;
 
@@ -9,15 +10,18 @@ namespace ANF.ANSL
     /// The Set Camera Position Function can be used to move the camera
     /// </summary>
     [ANSLFunctionAttribute(
-        
+
         functionBody: "setCameraRotation",
         functionAutoComplete: new string[] {
             "setCameraRotation(X;Y;Z)",
             "setCameraRotation(X;Y;Z;Duration;WaitForEnd)",
+            "setCameraRotation(X;Y;Z;Duration;WaitForEnd;Easing)",
             "setCameraRotation(Marker)",
             "setCameraRotation(Marker;Duration;WaitForEnd)",
+            "setCameraRotation(Marker;Duration;WaitForEnd;Easing)",
             "setCameraRotation(default)",
-            "setCameraRotation(default;Duration;WaitForEnd)"
+            "setCameraRotation(default;Duration;WaitForEnd)",
+            "setCameraRotation(default;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Rotates the camera")]
     public class SetCameraRotationFunction : ANSLFunction
@@ -31,8 +35,11 @@ namespace ANF.ANSL
                 new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT },
                 new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL },
+                new FunctionParameterType[]{ FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING },
                 new FunctionParameterType[]{FunctionParameterType.STRING },
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING},
             };
         }
 
@@ -44,9 +51,10 @@ namespace ANF.ANSL
                 Vector3 rotation = Vector3.zero;
                 float duration = 1.0f;
                 bool waitForEnd = false;
-                bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 2;
+                bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 3;
+                ANFLerpEase easing = ANFLerpEase.None;
 
-                if (parameters.GetTemplateId() <= 1)
+                if (parameters.GetTemplateId() <= 2)
                 {
                     // Explicit
                     if (parameters.GetParameter(0, out float x) &&
@@ -56,13 +64,18 @@ namespace ANF.ANSL
                         rotation = new Vector3(x, y, z);
                     }
 
-                    if (parameters.GetTemplateId() == 1)
+                    if (!immediate)
                     {
                         if (!parameters.GetParameter(4, out waitForEnd))
                             waitForEnd = false;
 
                         if (!parameters.GetParameter(3, out duration))
                             duration = 1.0f;
+
+                        if (parameters.GetParameter(5, out string easingStr))
+                            easing = ANFUtils.ParseEasing(easingStr);
+                        else
+                            easing = ANFLerpEase.None;
                     }
                 }
                 else
@@ -85,18 +98,23 @@ namespace ANF.ANSL
                             }
                         }
 
-                        if (parameters.GetTemplateId() == 3)
+                        if (!immediate)
                         {
                             if (!parameters.GetParameter(2, out waitForEnd))
                                 waitForEnd = false;
 
                             if (!parameters.GetParameter(1, out duration))
                                 duration = 1.0f;
+
+                            if (parameters.GetParameter(3, out string easingStr))
+                                easing = ANFUtils.ParseEasing(easingStr);
+                            else
+                                easing = ANFLerpEase.None;
                         }
                     }
                 }
 
-                cameraController.SetRotation(rotation, immediate, duration);
+                cameraController.SetRotation(rotation, immediate, duration, easing);
                 waitingForObject = !immediate && waitForEnd;
                 endProcess = !waitingForObject;
 

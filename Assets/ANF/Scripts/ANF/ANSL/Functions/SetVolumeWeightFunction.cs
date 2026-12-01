@@ -1,5 +1,6 @@
 using Leguar.TotalJSON;
 using ANF.Scene;
+using ANF.Utils;
 
 namespace ANF.ANSL
 {
@@ -11,7 +12,8 @@ namespace ANF.ANSL
         functionBody: "setVolumeWeight",
         functionAutoComplete: new string[] {
             "setVolumeWeight(Name;Weight)",
-            "setVolumeWeight(Name;Weight;Duration;WaitForEnd)"
+            "setVolumeWeight(Name;Weight;Duration;WaitForEnd)",
+            "setVolumeWeight(Name;Weight;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Sets a post process volume's weight")]
     public class SetVolumeWeightFunction : ANSLFunction
@@ -26,6 +28,8 @@ namespace ANF.ANSL
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT },
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING},
             };
         }
 
@@ -39,20 +43,23 @@ namespace ANF.ANSL
                 float duration = 1.0f;
                 bool waitForEnd = false;
                 bool immediate = parameters.GetTemplateId() == 0;
+                ANFLerpEase easing = ANFLerpEase.None;
 
-                if (parameters.GetTemplateId() == 1)
+                if (!immediate)
                 {
-                    if (parameters.GetTemplateId() == 1)
-                    {
-                        if (!parameters.GetParameter(3, out waitForEnd))
-                            waitForEnd = false;
+                    if (!parameters.GetParameter(3, out waitForEnd))
+                        waitForEnd = false;
 
-                        if (!parameters.GetParameter(2, out duration))
-                            duration = 1.0f;
-                    }
+                    if (!parameters.GetParameter(2, out duration))
+                        duration = 1.0f;
+
+                    if (parameters.GetParameter(4, out string easingStr))
+                        easing = ANFUtils.ParseEasing(easingStr);
+                    else
+                        easing = ANFLerpEase.None;
                 }
 
-                postProcessManager.SetVolume(currentVolumeName, weight, immediate, duration);
+                postProcessManager.SetVolume(currentVolumeName, weight, immediate, duration, easing);
                 waitingForObject = !immediate && waitForEnd;
                 endProcess = !waitingForObject;
             }

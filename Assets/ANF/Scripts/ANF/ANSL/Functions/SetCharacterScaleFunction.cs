@@ -1,4 +1,5 @@
 using ANF.Scene;
+using ANF.Utils;
 using Leguar.TotalJSON;
 using UnityEngine;
 
@@ -14,8 +15,10 @@ namespace ANF.ANSL
         functionAutoComplete: new string[] {
             "setCharacterScale(Name;X;Y;Z)",
             "setCharacterScale(Name;X;Y;Z;Duration;WaitForEnd)",
+            "setCharacterScale(Name;X;Y;Z;Duration;WaitForEnd;Easing)",
             "setCharacterScale(Name;Scale)",
-            "setCharacterScale(Name;Scale;Duration;WaitForEnd)"
+            "setCharacterScale(Name;Scale;Duration;WaitForEnd)",
+            "setCharacterScale(Name;Scale;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Scales a Character")]
     public class SetCharacterScaleFunction : ANSLFunction
@@ -32,9 +35,14 @@ namespace ANF.ANSL
                 new FunctionParameterType[]{FunctionParameterType.STRING,
                     FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL },
+                    new FunctionParameterType[]{FunctionParameterType.STRING,
+                    FunctionParameterType.FLOAT, FunctionParameterType.FLOAT, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING },
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT },
                 new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT,
                     FunctionParameterType.FLOAT, FunctionParameterType.BOOL},
+                new FunctionParameterType[]{FunctionParameterType.STRING, FunctionParameterType.FLOAT,
+                    FunctionParameterType.FLOAT, FunctionParameterType.BOOL, FunctionParameterType.STRING},
             };
         }
 
@@ -49,9 +57,10 @@ namespace ANF.ANSL
                     Vector3 scale = Vector3.one;
                     float duration = 1.0f;
                     bool waitForEnd = false;
-                    bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 2;
+                    bool immediate = parameters.GetTemplateId() == 0 || parameters.GetTemplateId() == 3;
+                    ANFLerpEase easing = ANFLerpEase.None;
 
-                    if (parameters.GetTemplateId() <= 1)
+                    if (parameters.GetTemplateId() <= 2)
                     {
                         // Explicit
                         if (parameters.GetParameter(1, out float x) &&
@@ -61,13 +70,18 @@ namespace ANF.ANSL
                             scale = new Vector3(x, y, z);
                         }
 
-                        if (parameters.GetTemplateId() == 1)
+                        if (!immediate)
                         {
                             if (!parameters.GetParameter(5, out waitForEnd))
                                 waitForEnd = false;
 
                             if (!parameters.GetParameter(4, out duration))
                                 duration = 1.0f;
+
+                            if (parameters.GetParameter(6, out string easingStr))
+                                easing = ANFUtils.ParseEasing(easingStr);
+                            else
+                                easing = ANFLerpEase.None;
                         }
                     }
                     else
@@ -77,18 +91,23 @@ namespace ANF.ANSL
                         {
                             scale = new Vector3(scaleUniform, scaleUniform, scaleUniform);
 
-                            if (parameters.GetTemplateId() == 3)
+                            if (!immediate)
                             {
                                 if (!parameters.GetParameter(3, out waitForEnd))
                                     waitForEnd = false;
 
                                 if (!parameters.GetParameter(2, out duration))
                                     duration = 1.0f;
+
+                                if (parameters.GetParameter(4, out string easingStr))
+                                    easing = ANFUtils.ParseEasing(easingStr);
+                                else
+                                    easing = ANFLerpEase.None;
                             }
                         }
                     }
 
-                    currentObject.SetScale(scale, immediate, duration);
+                    currentObject.SetScale(scale, immediate, duration, easing);
                     waitingForObject = !immediate && waitForEnd;
                     endProcess = !waitingForObject;
                 }
