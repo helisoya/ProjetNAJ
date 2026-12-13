@@ -1,0 +1,3 @@
+setInteractionScript(EndToCross2;../Movements/EndToCross2)
+
+interaction(true)

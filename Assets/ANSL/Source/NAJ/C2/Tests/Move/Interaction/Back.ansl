@@ -1,0 +1,4 @@
+setInteractionScript(BackToCross1;../Movements/BackToCross1)
+setInteractionScript(BackToCross2;../Movements/BackToCross2)
+
+interaction(true)

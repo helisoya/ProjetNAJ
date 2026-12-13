@@ -1,0 +1,23 @@
+setInteractionHidden(BackToCross1;true)
+setInteractionHidden(BackToCross2;true)
+setInteractionHidden(Cross1ToStart;false)
+setInteractionHidden(Cross1ToBack;false)
+setInteractionHidden(Cross1ToMid;false)
+
+setCameraManualRotateFocalPoint(CamCross1;true)
+setCameraManualRotateAngles(-60;60)
+setCameraManualRotateLerpValue(-40)
+
+if(MoveTestType == 0)
+	fadeBg(1;true)
+	setCameraPosition(CamCross1)
+	setCameraRotation(manualRotate)
+	fadeBg(0;false)
+else
+	setCameraRotation(0;270;0;0.5;false;OutQuad)
+	setCameraPosition(CamCross1;2.0;true;OutQuad)
+	setCameraRotation(0;-90;0)
+	setCameraRotation(manualRotate;0.5;true;OutQuad)
+endif
+
+load(../Interaction/Cross1)

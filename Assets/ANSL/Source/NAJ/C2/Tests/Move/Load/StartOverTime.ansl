@@ -1,0 +1,7 @@
+setBg(1)
+setLocation(MovementTestVisible)
+createUserVariable(MoveTestType;1)
+
+setBackground(C2/MoveTest)
+
+load(../Movements/StartImmediate)

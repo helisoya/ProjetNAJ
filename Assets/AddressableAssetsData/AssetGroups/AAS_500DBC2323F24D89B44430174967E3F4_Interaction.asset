@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AAS_500DBC2323F24D89B44430174967E3F4_Interaction
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: AAS_500DBC2323F24D89B44430174967E3F4_Interaction
+  m_GUID: 9703c512d0e606d458100f2360999433
+  m_SerializeEntries:
+  - m_GUID: 69fd3217f3b402c4f97a45704196527e
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/Cross1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77b351d4e33e5d74b96ecf8e10e69beb
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/Mid
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9837dc3d6e42ba14aa9a288f3e891d99
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/Start
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aecbd10a41d769142abc6ef7138afd16
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/Cross2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca8a2602d45cad0449c901557436471f
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/End
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1cdb4281eda6ed40a0500d87b5280c2
+    m_Address: ANSL/NAJ/C2/Tests/Move/Interaction/Back
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 19ac78ed4e63ead4086f69d50531a5b9, type: 2}
+    - {fileID: 11400000, guid: c2348b90b9f5e4e44a7f31476ae916de, type: 2}

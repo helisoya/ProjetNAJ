@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AAS_2AC9040B121CA30C4B3EF1BACBBD5884_Load
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: AAS_2AC9040B121CA30C4B3EF1BACBBD5884_Load
+  m_GUID: 53c654a2617a22243abb7786fc8b3600
+  m_SerializeEntries:
+  - m_GUID: 26a3dd59897dc89469446c6eadb531a3
+    m_Address: ANSL/NAJ/C2/Tests/Move/Load/StartImmediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f82fae5845448444191f4bd97220dcea
+    m_Address: ANSL/NAJ/C2/Tests/Move/Load/StartOverTime
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: f9be8a788fbab7449bd7f9a0d5342717, type: 2}
+    - {fileID: 11400000, guid: 1aa20d81c2ac64e448601398d41a00ff, type: 2}

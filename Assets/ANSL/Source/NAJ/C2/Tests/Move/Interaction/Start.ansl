@@ -1,0 +1,3 @@
+setInteractionScript(StartToCross1;../Movements/StartToCross1)
+
+interaction(true)

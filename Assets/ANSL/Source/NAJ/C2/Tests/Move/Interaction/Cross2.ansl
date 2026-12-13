@@ -1,0 +1,5 @@
+setInteractionScript(Cross2ToEnd;../Movements/Cross2ToEnd)
+setInteractionScript(Cross2ToMid;../Movements/Cross2ToMid)
+setInteractionScript(Cross2ToBack;../Movements/Cross2ToBack)
+
+interaction(true)

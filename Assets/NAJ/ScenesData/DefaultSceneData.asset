@@ -174,8 +174,8 @@ MonoBehaviour:
         enabledByDefault: 1
         startPosition: {x: 0, y: 0, z: -10}
         startRotation: {x: 0, y: 0, z: 0}
-        manualRotationSpeed: 40
-        screenEdgePercentage: 20
+        manualRotationSpeed: 80
+        screenEdgePercentage: 15
         uiToShake:
         - ANF.GUI.DialogUI
         - NAJ.GUI.ExaminationUI

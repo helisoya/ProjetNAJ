@@ -1,0 +1,19 @@
+#29FEFFE7CFD5B37865E1F13FF4EC0F68-0E8FD9051314F895481F835F46AC9054
+95StartToCross1false
+95Cross1ToStarttrue
+95Cross1ToBacktrue
+95Cross1ToMidtrue
+74CamStarttrue
+73080
+720
+47813MoveTestType == 0
+441true
+75CamStart
+76manualRotate
+440false
+4917
+76018000.5falseOutQuad
+75CamStart2.0trueOutQuad
+76manualRotate0.5trueOutQuad
+4917
+51../Interaction/Start

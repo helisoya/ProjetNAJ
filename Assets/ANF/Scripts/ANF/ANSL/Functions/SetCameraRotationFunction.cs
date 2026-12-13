@@ -21,7 +21,10 @@ namespace ANF.ANSL
             "setCameraRotation(Marker;Duration;WaitForEnd;Easing)",
             "setCameraRotation(default)",
             "setCameraRotation(default;Duration;WaitForEnd)",
-            "setCameraRotation(default;Duration;WaitForEnd;Easing)"
+            "setCameraRotation(default;Duration;WaitForEnd;Easing)",
+            "setCameraRotation(manualRotate)",
+            "setCameraRotation(manualRotate;Duration;WaitForEnd)",
+            "setCameraRotation(manualRotate;Duration;WaitForEnd;Easing)"
         },
         functionDesc: "Rotates the camera")]
     public class SetCameraRotationFunction : ANSLFunction
@@ -81,14 +84,17 @@ namespace ANF.ANSL
                 else
                 {
                     // Marker
-                    if (manager.GetWorld().GetComponent<BackgroundManager>(out BackgroundManager backgroundManager) &&
-                        parameters.GetParameter(0, out string marker))
+                    if (parameters.GetParameter(0, out string marker))
                     {
                         if (marker.Equals("default"))
                         {
                             rotation = cameraController.GetDefaultRotation();
                         }
-                        else
+                        else if (marker.Equals("manualRotate"))
+                        {
+                            rotation = cameraController.ComputeCameraManualRotationEuler();
+                        }
+                        else if (manager.GetWorld().GetComponent<BackgroundManager>(out BackgroundManager backgroundManager))
                         {
                             Background currentBackground = backgroundManager.GetBackground();
 

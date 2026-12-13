@@ -325,7 +325,7 @@ namespace ANF.Scene
             }
             else
             {
-                Vector3 target = ComputeCameraManualRotation().eulerAngles;
+                Vector3 target = ComputeCameraManualRotationEuler();
 
                 if (Rotating)
                     lerpRotation.StartLerp(target, lerpRotation.target, lerpRotation.transitionDuration * (1.0f - lerpRotation.t), lerpRotation.easing);
@@ -377,7 +377,7 @@ namespace ANF.Scene
         /// <summary>
 		/// Computes the current camera rotation based on manual rotation
 		/// </summary>
-        private Quaternion ComputeCameraManualRotation()
+        public Quaternion ComputeCameraManualRotation()
         {
             float minValue = manualRotationFocalPoint.y + allowedManualRotation.x;
             float maxValue = manualRotationFocalPoint.y + allowedManualRotation.y;
@@ -385,6 +385,19 @@ namespace ANF.Scene
             float baseLerp = Mathf.Lerp(minValue, maxValue, currentManualRotationLerp);
 
             return Quaternion.Euler(cameraTransform.eulerAngles.x, baseLerp, cameraTransform.eulerAngles.z);
+        }
+
+        /// <summary>
+        /// Computes the current camera rotation based on manual rotation as euler angles 
+        /// </summary>
+        public Vector3 ComputeCameraManualRotationEuler()
+        {
+            float minValue = manualRotationFocalPoint.y + allowedManualRotation.x;
+            float maxValue = manualRotationFocalPoint.y + allowedManualRotation.y;
+
+            float baseLerp = Mathf.Lerp(minValue, maxValue, currentManualRotationLerp);
+
+            return new Vector3(cameraTransform.eulerAngles.x, baseLerp, cameraTransform.eulerAngles.z);
         }
 
         /// <summary>

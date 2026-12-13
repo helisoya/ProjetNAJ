@@ -300,7 +300,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ANF.GUI.CameraManualPanUI
   canBeSaved: 1
-  enabledByDefault: 1
+  enabledByDefault: 0
   root: {fileID: 4103773390249292207}
   lockComponents: []
   enabledTransition:

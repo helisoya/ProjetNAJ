@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AAS_77B40FFC126E3262870BBBA35E45A449_Movements
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: AAS_77B40FFC126E3262870BBBA35E45A449_Movements
+  m_GUID: 99f51a0f305057c4dafce57c5432fc70
+  m_SerializeEntries:
+  - m_GUID: 0947aa04f430c51499355e75b4e26184
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/StartImmediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 296c273952bec074c8544067ce81aeee
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross1Immediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 408dce69e8eab8946aaea59cc648b1d2
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/EndToCross2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 541c599fe25fec1449fcec4f49cc6ac2
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross1ToStart
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c723af0b4a4adc4abcd9aa4606e2dc5
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/EndImmediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6aef1a04b5eb96b45a7b0cd87e81bec9
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/StartToCross1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 858632515c1bb7d4aba4ff2407d6ea1c
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/BackToCross1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85c6731eafc69c64eb481b36c4b3a880
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross2Immediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e8c8eb71f46c7b4bb09c39ace0a8b6b
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/MidImmediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98ca3d95bd1539449975ff81fa2227a4
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross2ToBack
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99b2fe6f97d98be4da8766a43dd6c6ea
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross2ToEnd
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a785d2ef7b2f1b047939a1dfb178824d
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/BackImmediate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a78fd005b9a97db48aee5f57fa979c3e
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross2ToMid
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b399f293a626e514e84a151af4d41ef9
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/MidToCross2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d45fa0470c489a84d9907900af5b2252
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross1ToBack
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd459482712b17a4bae9043828c925e1
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/Cross1ToMid
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed09d6fbb57989c49af3015e455e6140
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/BackToCross2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f18b1f41ab43f494bb4bf2dd28da571e
+    m_Address: ANSL/NAJ/C2/Tests/Move/Movements/MidToCross1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 38b505f1bb7b4f24e89a108860b5614f, type: 2}
+    - {fileID: 11400000, guid: 79501df889acc5b41bc25d4529af74f8, type: 2}
