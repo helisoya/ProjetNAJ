@@ -44,7 +44,7 @@ dialog(null;null;C1_Intro_A_13)
 dialog(Char_Unknown;null;C1_Intro_A_14)
 dialog(null;null;C1_Intro_A_15)
 
-addCharacter(Sartt;true;Front)
+addCharacter(Sartt;true;C/Front)
 setCharacterAlpha(Sartt;1;1;false)
 
 dialog(Char_Rann;null;C1_Intro_A_16)

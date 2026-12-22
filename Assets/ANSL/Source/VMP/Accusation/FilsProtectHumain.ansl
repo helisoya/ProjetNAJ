@@ -1,9 +1,0 @@
-setCharacterAlpha(Chasseur;0;0.5;true)
-setCharacterAlpha(Rival;0;0.5;true)
-setCharacterAlpha(Fils;1;0.5;false)
-
-dialog(Char_Fils;null;Scene_End_FilsChasseur1_1)
-dialog(Char_Fils;null;Scene_End_FilsChasseur1_2)
-dialog(null;null;Scene_End_FilsChasseur1_3)
-
-load(FilsChasseurTop)

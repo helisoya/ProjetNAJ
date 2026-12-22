@@ -1,0 +1,21 @@
+newmtl Brick5
+map_Pm Brick5_Mask.jpg
+bump Brick5_Normal.jpg
+map_Kd Brick5_Albedo.jpg
+Kd 1 1 1
+d 1
+
+newmtl Wood2
+map_Pm Wood2_Mask.jpg
+bump Wood2_Normal.jpg
+map_Kd Wood2_Albedo.jpg
+Kd 1 1 1
+d 1
+
+newmtl Metal3
+map_Pm Metal3_Mask.jpg
+bump Metal3_Normal.jpg
+map_Kd Metal3_Albedo.jpg
+Kd 1 1 1
+d 1
+

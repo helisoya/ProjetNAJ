@@ -1,0 +1,10 @@
+setBackground(C2/TutorialForest;true)
+
+fadeFg(0;false)
+
+setCameraManualRotateFocalPoint(current;true)
+setCameraManualRotateAngles(-40;40)
+
+dialog(null;null;INTRODIALOG)
+
+load(TutorialInteraction)

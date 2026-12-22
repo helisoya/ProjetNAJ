@@ -21,6 +21,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Scripts
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0dead0422d2d7ec41a94265dc4f6bf53
+    m_Address: ANSL/ANF/Tests/CameraMarker
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 12112ab050a65134a82e747402fb70a1
     m_Address: ANSL/ANF/Tests/Block
     m_ReadOnly: 0

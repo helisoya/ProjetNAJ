@@ -84,32 +84,38 @@ namespace ANF.ANSL
                                 easing = ANFLerpEase.None;
                         }
                     }
-                    else
+                    else if (parameters.GetParameter(1, out string marker))
                     {
-                        // Marker
-                        if (manager.GetWorld().GetComponent<ANF.Scene.BackgroundManager>(out ANF.Scene.BackgroundManager backgroundManager) &&
-                            parameters.GetParameter(1, out string marker))
+                        bool isCameraMarker = marker.StartsWith("C/");
+
+                        if (!immediate)
+                        {
+                            if (!parameters.GetParameter(3, out waitForEnd))
+                                waitForEnd = false;
+
+                            if (!parameters.GetParameter(2, out duration))
+                                duration = 1.0f;
+
+                            if (parameters.GetParameter(4, out string easingStr))
+                                easing = ANFUtils.ParseEasing(easingStr);
+                            else
+                                easing = ANFLerpEase.None;
+                        }
+
+                        if (!isCameraMarker &&
+                            manager.GetWorld().GetComponent<ANF.Scene.BackgroundManager>(out ANF.Scene.BackgroundManager backgroundManager))
                         {
                             ANF.Scene.Background currentBackground = backgroundManager.GetBackground();
 
-                            if (currentBackground != null && marker != null)
-                            {
+                            if (currentBackground != null)
                                 position = currentBackground.GetMarkerPosition(marker);
-                            }
 
-                            if (!immediate)
-                            {
-                                if (!parameters.GetParameter(3, out waitForEnd))
-                                    waitForEnd = false;
-
-                                if (!parameters.GetParameter(2, out duration))
-                                    duration = 1.0f;
-
-                                if (parameters.GetParameter(4, out string easingStr))
-                                    easing = ANFUtils.ParseEasing(easingStr);
-                                else
-                                    easing = ANFLerpEase.None;
-                            }
+                        }
+                        else if (isCameraMarker &&
+                            manager.GetWorld().GetComponent(out MainCameraController mainCameraController))
+                        {
+                            marker = marker.Substring(2);
+                            position = mainCameraController.GetCameraMarkerPosition(marker);
                         }
                     }
 

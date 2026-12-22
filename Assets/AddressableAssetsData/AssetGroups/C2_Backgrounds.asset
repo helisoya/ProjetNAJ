@@ -15,8 +15,23 @@ MonoBehaviour:
   m_GroupName: C2_Backgrounds
   m_GUID: 177a4ec6cff8a53418bd99965591a7e0
   m_SerializeEntries:
+  - m_GUID: 639dd8d49cb27b6418a03c578ba1cc40
+    m_Address: Backgrounds/C2/Junction
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7c90b4790aa76d74db04608b4e7129e9
     m_Address: Backgrounds/C2/MoveTest
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d2538cc3ea6b4848afc3cea62f9d6b1
+    m_Address: Backgrounds/C2/TutorialForest
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9362487f34ed6348b02da355e4ab32b
+    m_Address: Backgrounds/C2/Taliakii
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -3,8 +3,8 @@ showDialogWindow(false)
 setCameraPosition(49.26189;-9.196307;-46.78981)
 setCameraRotation(2.958;-182.578;0.0)
 
-setCharacterPosition(GeraldCoat;HideoutSpot)
-setCharacterRotation(GeraldCoat;HideoutSpot)
+setCharacterPosition(GeraldCoat;C/Front)
+setCharacterRotation(GeraldCoat;C/Front)
 :setGeraldUseKnife(Coat)
 :setGeraldEyeSerious(Coat)
 

@@ -1,3 +1,4 @@
+using ANF.Scene;
 using Leguar.TotalJSON;
 
 
@@ -46,14 +47,28 @@ namespace ANF.ANSL
                     if (hidden)
                         obj.SetAlpha(0, true);
 
-                    if (marker != null && manager.GetWorld().GetComponent<ANF.Scene.BackgroundManager>(out ANF.Scene.BackgroundManager backgroundManager))
+                    if (marker != null)
                     {
-                        ANF.Scene.Background currentBackground = backgroundManager.GetBackground();
-
-                        if (currentBackground != null)
+                        bool isCameraMarker = marker.StartsWith("C/");
+                        if (!isCameraMarker &&
+                            manager.GetWorld().GetComponent<ANF.Scene.BackgroundManager>(out ANF.Scene.BackgroundManager backgroundManager))
                         {
-                            obj.SetPosition(currentBackground.GetMarkerPosition(marker), true);
-                            obj.SetRotation(currentBackground.GetMarkerRotation(marker), true);
+                            ANF.Scene.Background currentBackground = backgroundManager.GetBackground();
+
+                            if (currentBackground != null)
+                            {
+                                obj.SetPosition(currentBackground.GetMarkerPosition(marker), true);
+                                obj.SetRotation(currentBackground.GetMarkerRotation(marker), true);
+                            }
+
+                        }
+                        else if (isCameraMarker &&
+                            manager.GetWorld().GetComponent(out MainCameraController mainCameraController))
+                        {
+                            marker = marker.Substring(2);
+
+                            obj.SetPosition(mainCameraController.GetCameraMarkerPosition(marker), true);
+                            obj.SetRotation(mainCameraController.GetCameraMarkerRotation(marker), true);
                         }
                     }
                 }

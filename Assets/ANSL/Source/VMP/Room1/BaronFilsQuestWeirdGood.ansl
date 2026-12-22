@@ -1,8 +1,0 @@
-dialog(Char_LoupGarou;null;Talk_Baron_SecretFils_Found_1)
-dialog(Char_Baron;null;Talk_Baron_SecretFils_Found_2)
-dialog(Char_Baron;null;Talk_Baron_SecretFils_Found_3)
-dialog(Char_Baron;null;Talk_Baron_SecretFils_Found_4)
-dialog(Char_Baron;null;Talk_Baron_SecretFils_Found_5)
-dialog(Char_LoupGarou;null;Talk_Baron_SecretFils_Found_6)
-variable(ValueBaron;+;1)
-variable(PutPressureOnRival;=;1)

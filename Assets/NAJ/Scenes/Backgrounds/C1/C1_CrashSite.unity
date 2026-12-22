@@ -50865,7 +50865,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1761714401173208604}
   - {fileID: 654485382}
   - {fileID: 1911712321}
   m_Father: {fileID: 3168500641099172320}
@@ -51165,21 +51164,6 @@ Transform:
   - {fileID: 5483175945322150360}
   m_Father: {fileID: 2116563825812684855}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 34.658}
---- !u!4 &1761714401173208604
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7286765416976312379}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -0.049, y: 0.85, z: -23.27}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 125855855177417785}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!4 &1819571856520884120
 Transform:
   m_ObjectHideFlags: 0
@@ -52410,22 +52394,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!1 &7286765416976312379
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1761714401173208604}
-  m_Layer: 0
-  m_Name: Front
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!1 &7392492438749583448
 GameObject:
   m_ObjectHideFlags: 0
@@ -52500,8 +52468,6 @@ MonoBehaviour:
       Value: {fileID: 1916355477}
   markers:
     _serializedList:
-    - Key: Front
-      Value: {fileID: 1761714401173208604}
     - Key: Captain
       Value: {fileID: 1911712321}
     - Key: Sherif

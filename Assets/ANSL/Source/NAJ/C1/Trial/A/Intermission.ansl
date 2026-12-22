@@ -108,8 +108,8 @@ dialog(null;null;C1_Trial1_D_42)
 
 setCharacterAlpha(Juno;0)
 
-setCharacterPosition(Juno;LobbySpot)
-setCharacterRotation(Juno;LobbySpot)
+setCharacterPosition(Juno;C/Front)
+setCharacterRotation(Juno;C/Front)
 
 :setJunoEyeSerious()
 

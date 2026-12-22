@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AAS_49B2786E8CA4DA299200E4F82E2303D7_Intro
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: AAS_49B2786E8CA4DA299200E4F82E2303D7_Intro
+  m_GUID: 3767f33e625a2184da0607a750d5a021
+  m_SerializeEntries:
+  - m_GUID: 0efd3bd87a1b69342ae8654da0866d3d
+    m_Address: ANSL/NAJ/C2/Intro/TutorialRock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 799e50bc3e2820d4bbceecc357795f82
+    m_Address: ANSL/NAJ/C2/Intro/TutorialMushrooms
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95deb816f694ae64fa2844ade6eb66bb
+    m_Address: ANSL/NAJ/C2/Intro/Cutscene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8260ae6b22ba6e4eb4265318554032d
+    m_Address: ANSL/NAJ/C2/Intro/TutorialStart
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e64c26f434f433a418154f03b3a79587
+    m_Address: ANSL/NAJ/C2/Intro/TutorialInteraction
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc43db08d4e455d419d487e5c031bfa3
+    m_Address: ANSL/NAJ/C2/Intro/TutorialBush
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 3c6120241aa620044bf6fdd75997b86e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: cfe1fab3a9bffd146b5ede3be81f5196, type: 2}
+    - {fileID: 11400000, guid: d7b0f256e40d165418f46f766ae7cf5b, type: 2}

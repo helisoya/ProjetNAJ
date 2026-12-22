@@ -1,6 +1,0 @@
-dialog(Char_Baron;null;Talk_Baron_Verre_Content_1)
-dialog(Char_Baron;null;Talk_Baron_Verre_Content_2)
-dialog(Char_Baron;null;Talk_Baron_Verre_Content_3)
-variable(ValueBaron;+;1)
-variable(DrinkQuest;=;3)
-variable(FilsWeirdQuest;=;1)

@@ -1,0 +1,9 @@
+fadeFg(0;false)
+
+# Cutscene
+
+dialog(null;null;CUTSCENE)
+
+fadeFg(1;true)
+
+load(TutorialStart)

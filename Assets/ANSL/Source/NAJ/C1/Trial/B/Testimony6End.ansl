@@ -598,8 +598,8 @@ removeCharacter(Judge)
 
 setCharacterAlpha(Juno;0)
 :setJunoEyeNormal()
-setCharacterPosition(Juno;LobbySpot)
-setCharacterRotation(Juno;LobbySpot)
+setCharacterPosition(Juno;C/Front)
+setCharacterRotation(Juno;C/Front)
 
 fadeBg(0;false)
 

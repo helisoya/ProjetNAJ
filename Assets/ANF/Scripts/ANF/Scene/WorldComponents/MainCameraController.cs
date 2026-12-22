@@ -1,6 +1,7 @@
 using ANF.GUI;
 using ANF.Persistent;
 using ANF.Utils;
+using AYellowpaper.SerializedCollections;
 using DG.Tweening;
 using Leguar.TotalJSON;
 using UnityEngine;
@@ -35,6 +36,9 @@ namespace ANF.Scene
         private float shakeStrength;
         private float shakeTime;
         public bool Shaking { get; private set; }
+
+        [Header("Camera Makers")]
+        [SerializeField] private SerializedDictionary<string, CameraMarker> cameraMarkers;
 
         private Transform cameraTransform;
         private LerpInstanceVector3 lerpRotation;
@@ -90,6 +94,41 @@ namespace ANF.Scene
             return currentManualRotationLerp;
         }
 
+        /// <summary>
+		/// Gets a camera marker's position
+		/// </summary>
+		/// <param name="id">The marker's Id</param>
+		/// <returns>The marker's position</returns>
+        public Vector3 GetCameraMarkerPosition(string id)
+        {
+            Debug.Log($"seaching for camera marker {id}");
+            if (cameraMarkers.TryGetValue(id, out CameraMarker cameraMarker))
+            {
+                Debug.Log($"found with offset {cameraMarker.offsetPosition}");
+                return currentPosition +
+                    cameraTransform.right * cameraMarker.offsetPosition.x +
+                    cameraTransform.up * cameraMarker.offsetPosition.y +
+                    cameraTransform.forward * cameraMarker.offsetPosition.z;
+            }
+            return currentPosition;
+        }
+
+        /// <summary>
+        /// Gets a camera marker's rotation
+        /// </summary>
+        /// <param name="id">The marker's Id</param>
+        /// <returns>The marker's rotation</returns>
+        public Vector3 GetCameraMarkerRotation(string id)
+        {
+            Debug.Log($"seaching for camera marker {id}");
+            if (cameraMarkers.TryGetValue(id, out CameraMarker cameraMarker))
+            {
+                Debug.Log($"found with offset {cameraMarker.offsetRotation} for base {currentRotation}");
+                return currentRotation + cameraMarker.offsetRotation;
+            }
+            return Vector3.zero;
+        }
+
         public override WorldComponent CloneComponent()
         {
             return new MainCameraController()
@@ -101,7 +140,8 @@ namespace ANF.Scene
                 canManualRotate = canManualRotate,
                 manualRotationSpeed = manualRotationSpeed,
                 currentManualRotationLerp = currentManualRotationLerp,
-                screenEdgePercentage = screenEdgePercentage
+                screenEdgePercentage = screenEdgePercentage,
+                cameraMarkers = cameraMarkers
             };
         }
 
@@ -609,5 +649,16 @@ namespace ANF.Scene
         {
             return false;
         }
+    }
+
+
+    /// <summary>
+	/// Represents a camera marker
+	/// </summary>
+    [System.Serializable]
+    public struct CameraMarker
+    {
+        public Vector3 offsetPosition;
+        public Vector3 offsetRotation;
     }
 }

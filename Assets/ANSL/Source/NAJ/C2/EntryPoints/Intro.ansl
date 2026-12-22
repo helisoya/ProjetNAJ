@@ -1,0 +1,7 @@
+setFg(1)
+
+load(GeneralSetup)
+setLocals(c2_common;c2_intro)
+setLocation(Location_C2_Intro)
+
+load(../Intro/Cutscene)

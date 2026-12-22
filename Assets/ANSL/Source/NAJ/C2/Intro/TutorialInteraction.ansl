@@ -1,0 +1,6 @@
+setInteractionScript(Exit;true)
+setInteractionScript(Mushrooms;TutorialMushrooms)
+setInteractionScript(Rock;TutorialRock)
+setInteractionScript(Bush;TutorialBush)
+
+interaction(true)
