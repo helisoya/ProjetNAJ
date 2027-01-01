@@ -315,3 +315,60 @@ Define setJunoEyeSurprise()
 setCharacterEye(Juno;Surprise)
 setCharacterMouth(Juno;Surprise)
 EndDefine
+
+# Case 2
+
+Define setBoundiNormal()
+setCharacterBody(Boundi;Normal;0.1)
+EndDefine
+
+Define setBoundiHandOnHead()
+setCharacterBody(Boundi;OnHead;0.1)
+EndDefine
+
+Define setBoundiStress()
+setCharacterBody(Boundi;Stress;0.1)
+EndDefine
+
+Define setBoundiPoint()
+setCharacterBody(Boundi;Point;0.1)
+EndDefine
+
+Define setBoundiGrippingHead()
+setCharacterBody(Boundi;GrippingHead;0.1)
+EndDefine
+
+Define setBoundiEyeNormal()
+setCharacterEye(Boundi;Normal)
+setCharacterMouth(Boundi;Normal)
+EndDefine
+
+Define setBoundiEyeThinking()
+setCharacterEye(Boundi;Thinking)
+setCharacterMouth(Boundi;Thinking)
+EndDefine
+
+Define setBoundiEyeSmug()
+setCharacterEye(Boundi;Smug)
+setCharacterMouth(Boundi;Smug)
+EndDefine
+
+Define setBoundiEyeKekaku()
+setCharacterEye(Boundi;Kekaku)
+setCharacterMouth(Boundi;Smug)
+EndDefine
+
+Define setBoundiEyeHalfKekaku()
+setCharacterEye(Boundi;HalfKekaku)
+setCharacterMouth(Boundi;Smug)
+EndDefine
+
+Define setBoundiEyeSurprise()
+setCharacterEye(Boundi;Surprise)
+setCharacterMouth(Boundi;Surprise)
+EndDefine
+
+Define setBoundiEyeStress()
+setCharacterEye(Boundi;Normal)
+setCharacterMouth(Boundi;Surprise)
+EndDefine

@@ -1,6 +1,9 @@
 using System.IO;
 using Unity.VisualScripting;
 using UnityEditor;
+using UnityEditor.AddressableAssets;
+using UnityEditor.AddressableAssets.Settings;
+using UnityEditor.AddressableAssets.Settings.GroupSchemas;
 using UnityEditor.Animations;
 using UnityEditor.UIElements;
 using UnityEngine;
@@ -26,6 +29,8 @@ namespace ANF.Editor
         private Vector3Field interactionBoxSizeField;
         private Toggle createTemplateAnimationsToggle;
         private TextField animationsPathField;
+        private Toggle linkToAddressablesToggle;
+        private TextField adressableGroupField;
         private CharacterGeneratorType type;
 
         public enum CharacterGeneratorType
@@ -62,38 +67,45 @@ namespace ANF.Editor
             VisualElement root = rootVisualElement;
             root.style.flexWrap = Wrap.Wrap;
 
+            ScrollView scrollView = new ScrollView();
+            scrollView.horizontalScrollerVisibility = ScrollerVisibility.Hidden;
+            scrollView.verticalScrollerVisibility = ScrollerVisibility.Auto;
+            root.Add(scrollView);
+
+
             Label label = new Label("Character Generator");
-            root.Add(label);
+            scrollView.Add(label);
 
             if (type == CharacterGeneratorType.Default)
             {
                 Label desc = new Label("Generates a character. This character will not have eyes / mouths setup by default.");
                 desc.style.flexWrap = Wrap.Wrap;
-                root.Add(desc);
+                scrollView.Add(desc);
             }
             else if (type == CharacterGeneratorType.MouthEyeSprites)
             {
                 Label desc = new Label("Generates a character. Eyes & Mouth sprite renderer will be generated as well. Check the default test character if you want to see the end result.");
                 desc.style.flexWrap = Wrap.Wrap;
-                root.Add(desc);
+                scrollView.Add(desc);
             }
 
             characterIdField = new TextField("Character's ID");
-            root.Add(characterIdField);
+            scrollView.Add(characterIdField);
 
             modelField = new ObjectField("Character's model");
             modelField.objectType = typeof(GameObject);
-            root.Add(modelField);
+            scrollView.Add(modelField);
 
             interactionIconField = new ObjectField("Interaction Icon");
             interactionIconField.objectType = typeof(Texture2D);
-            root.Add(interactionIconField);
+            scrollView.Add(interactionIconField);
 
             interactionBoxCenterField = new Vector3Field("Interaction Box Center");
-            root.Add(interactionBoxCenterField);
+            scrollView.Add(interactionBoxCenterField);
 
             interactionBoxSizeField = new Vector3Field("Interaction Box Size");
-            root.Add(interactionBoxSizeField);
+            interactionBoxSizeField.style.paddingBottom = 50.0f;
+            scrollView.Add(interactionBoxSizeField);
 
             interactionBoxCenterField.SetValueWithoutNotify(
                 new Vector3(
@@ -119,32 +131,34 @@ namespace ANF.Editor
             if (type == CharacterGeneratorType.MouthEyeSprites)
             {
                 hierarchyField = new TextField("Path to Head");
-                root.Add(hierarchyField);
+                scrollView.Add(hierarchyField);
 
-                root.Add(new Label("Mouth & Eyes sprites must :"));
-                root.Add(new Label("1) Be strictly in 3 parts. (3 sprites for one animation)"));
-                root.Add(new Label("2) Have the same path. (Part of the same texture)"));
-                root.Add(new Label("3) Have the same name, with a _0,_1,_2 attached at the end"));
-                root.Add(new Label("The used sprites will be infered from the given sprite name."));
-                root.Add(new Label("Ex : Test_Eye_0, Test_Eye_1, Test_Eye_2"));
+                scrollView.Add(new Label("Mouth & Eyes sprites must :"));
+                scrollView.Add(new Label("1) Be strictly in 3 parts. (3 sprites for one animation)"));
+                scrollView.Add(new Label("2) Have the same path. (Part of the same texture)"));
+                scrollView.Add(new Label("3) Have the same name, with a _0,_1,_2 attached at the end"));
+                scrollView.Add(new Label("The used sprites will be infered from the given sprite name."));
+                scrollView.Add(new Label("Ex : Test_Eye_0, Test_Eye_1, Test_Eye_2"));
 
                 eyesField = new ObjectField("Eyes sprite");
                 eyesField.objectType = typeof(Sprite);
-                root.Add(eyesField);
+                scrollView.Add(eyesField);
 
                 mouthField = new ObjectField("Mouth Sprite");
                 mouthField.objectType = typeof(Sprite);
-                root.Add(mouthField);
+                scrollView.Add(mouthField);
 
                 spriteMaterialField = new ObjectField("Sprite Material");
                 spriteMaterialField.objectType = typeof(Material);
-                root.Add(spriteMaterialField);
+                scrollView.Add(spriteMaterialField);
 
                 spriteScaleField = new Vector3Field("Sprite Scale");
-                root.Add(spriteScaleField);
+                scrollView.Add(spriteScaleField);
 
                 spritePositionField = new Vector3Field("Sprite position");
-                root.Add(spritePositionField);
+                scrollView.Add(spritePositionField);
+
+                spritePositionField.style.paddingBottom = 50.0f;
 
                 spriteScaleField.SetValueWithoutNotify(
                     new Vector3(
@@ -171,26 +185,35 @@ namespace ANF.Editor
             }
 
             animationsPathField = new TextField("Animation's path (A subfolder will be created)");
-            root.Add(animationsPathField);
+            scrollView.Add(animationsPathField);
 
             createTemplateAnimationsToggle = new Toggle("Create Template Animations");
-            root.Add(createTemplateAnimationsToggle);
+            scrollView.Add(createTemplateAnimationsToggle);
 
             createTemplateAnimationsToggle.SetValueWithoutNotify(EditorPrefs.GetBool("ANF_CG_CREATETEMPLATE", true));
             animationsPathField.SetValueWithoutNotify(EditorPrefs.GetString("ANF_CG_ANIM_FOLDER", "Assets/Animations/Characters/"));
+
+            linkToAddressablesToggle = new Toggle("Link Character to Addressable System");
+            scrollView.Add(linkToAddressablesToggle);
+
+            adressableGroupField = new TextField("Addressable Group");
+            scrollView.Add(adressableGroupField);
+
+            linkToAddressablesToggle.SetValueWithoutNotify(EditorPrefs.GetBool("ANF_CG_LINKADDRESSABLES", true));
+            adressableGroupField.SetValueWithoutNotify(EditorPrefs.GetString("ANF_CG_ADDRESSABLEGROUP", "CharacterGroup"));
 
 
             Button button = new Button();
             button.name = "button";
             button.text = "Generate";
             button.clicked += OnGenerate;
-            root.Add(button);
+            scrollView.Add(button);
 
             Button resetButton = new Button();
             resetButton.name = "buttonReset";
             resetButton.text = "Reset Values";
             resetButton.clicked += ResetValues;
-            root.Add(resetButton);
+            scrollView.Add(resetButton);
         }
 
         void ResetValues()
@@ -216,6 +239,9 @@ namespace ANF.Editor
             if (modelField.value == null || interactionIconField.value == null || string.IsNullOrEmpty(characterIdField.value))
                 return;
 
+            if (linkToAddressablesToggle.value && string.IsNullOrEmpty(adressableGroupField.value))
+                return;
+
 
             EditorPrefs.SetString("ANF_CG_NAME", characterIdField.value);
             EditorPrefs.SetString("ANF_CG_NAME", characterIdField.value);
@@ -223,6 +249,8 @@ namespace ANF.Editor
             EditorPrefs.SetString("ANF_CG_INTERACTION", AssetDatabase.GetAssetPath(interactionIconField.value));
             EditorPrefs.SetBool("ANF_CG_CREATETEMPLATE", createTemplateAnimationsToggle.value);
             EditorPrefs.SetString("ANF_CG_ANIM_FOLDER", animationsPathField.value);
+            EditorPrefs.SetBool("ANF_CG_LINKADDRESSABLES", linkToAddressablesToggle.value);
+            EditorPrefs.SetString("ANF_CG_ADDRESSABLEGROUP", adressableGroupField.value);
 
             EditorPrefs.SetFloat("ANF_CG_INTERACTION_BOX_CENTER_X", interactionBoxCenterField.value.x);
             EditorPrefs.SetFloat("ANF_CG_INTERACTION_BOX_CENTER_Y", interactionBoxCenterField.value.y);
@@ -378,9 +406,28 @@ namespace ANF.Editor
 
             // Generate Prefab
             bool success;
+
+            string prefabPath = "Assets/Data/Characters/" + characterIdField.value + ".prefab";
             PrefabUtility.SaveAsPrefabAssetAndConnect(characterRoot,
-                "Assets/Resources/Characters/" + characterIdField.value + ".prefab",
+                prefabPath,
                 InteractionMode.AutomatedAction, out success);
+
+            if (success && linkToAddressablesToggle.value)
+            {
+                AddressableAssetSettings addressableSettings = AddressableAssetSettingsDefaultObject.Settings;
+                AddressableAssetGroup group = addressableSettings.FindGroup(adressableGroupField.value);
+
+                if (!group)
+                {
+                    group = addressableSettings.CreateGroup(adressableGroupField.value, false, false, false,
+                    null, typeof(BundledAssetGroupSchema), typeof(ContentUpdateGroupSchema));
+                    group.GetSchema<BundledAssetGroupSchema>().BundleNaming = BundledAssetGroupSchema.BundleNamingStyle.NoHash;
+                }
+
+                AddressableAssetEntry entry = addressableSettings.CreateOrMoveEntry(AssetDatabase.AssetPathToGUID(prefabPath), group);
+                entry.SetAddress("Characters/" + characterIdField.value);
+                entry.SetLabel("Characters", true);
+            }
 
             AssetDatabase.SaveAssets();
 

@@ -47,7 +47,7 @@ namespace ANF.Editor
                 character.GetAnimator().runtimeAnimatorController is AnimatorController)
             {
                 pathToAnimations = AssetDatabase.GetAssetPath(character.GetAnimator().runtimeAnimatorController);
-                pathToAnimations = Path.GetDirectoryName(pathToAnimations).Replace('\\','/') + '/';
+                pathToAnimations = Path.GetDirectoryName(pathToAnimations).Replace('\\', '/') + '/';
 
                 GUILayout.Label($"Path to animations : {pathToAnimations}");
 
@@ -307,13 +307,12 @@ namespace ANF.Editor
                 if (state.state.name.Equals(newStateName))
                     return;
 
-            // Copy Template Animations
-            AssetDatabase.CopyAsset("Assets/Settings/ANF/Templates/Animations/Body/Normal_Idle.anim", pathToAnimations + newStateName + "_Idle.anim");
-            AssetDatabase.CopyAsset("Assets/Settings/ANF/Templates/Animations/Body/Normal_Speak.anim", pathToAnimations + newStateName + "_Speak.anim");
+            // Copy Template Animation
 
-            CreateFromBlendTree(animator, stateMachine, 0, pathToAnimations, newStateName,
-                AssetDatabase.LoadAssetAtPath<AnimationClip>(pathToAnimations + newStateName + "_Idle.anim"),
-                AssetDatabase.LoadAssetAtPath<AnimationClip>(pathToAnimations + newStateName + "_Speak.anim"), false);
+            AssetDatabase.CopyAsset("Assets/Settings/ANF/Templates/Animations/Body/Normal.anim", pathToAnimations + newStateName + ".anim");
+
+            CreateFromAnimationClip(animator, stateMachine, pathToAnimations, newStateName,
+                AssetDatabase.LoadAssetAtPath<AnimationClip>(pathToAnimations + newStateName + ".anim"), false);
         }
 
         /// <summary>
